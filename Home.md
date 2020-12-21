@@ -20,7 +20,7 @@ Filament: PLA 1.75mm
 
 Nozzle: 0.8mm
 
-# Duplicator
+# Duplicator 4X (Wanhao)
 
 Octoprint Address: ??
 
