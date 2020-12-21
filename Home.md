@@ -12,7 +12,9 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 ***
 
-# Taz 5 (Lulzbot)
+# Printers
+
+## Taz 5 (Lulzbot)
 
 [Manual](https://www.lulzbot.com/content/downloads)
 
@@ -24,7 +26,7 @@ Filament: ABS 2.85mm
 
 Nozzle: 0.6mm
 
-# CR-10 S5 (Creality)
+## CR-10 S5 (Creality)
 
 [Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
 
@@ -36,7 +38,7 @@ Filament: PLA 1.75mm
 
 Nozzle: 0.8mm
 
-# Duplicator 4X (Wanhao)
+## Duplicator 4X (Wanhao)
 
 [Manual](http://wanhao3dprinter.eu/wp-content/uploads/2014/03/Duplicator_4_4X_User_Manual.pdf)
 
@@ -48,7 +50,7 @@ Filament: PLA Ø??
 
 Nozzle: 0.4mm ??
 
-# CreatBot DX
+## CreatBot DX
 
 [Manual](https://www.creatbot.com/downloads/CreatBot_User_Manual_V7.2_DSeries_en.pdf)
 
