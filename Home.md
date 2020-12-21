@@ -4,40 +4,38 @@
 
 Octoprint Address: **taz.local**
 
+Build Volume: 280 x 280 x 285 *
+
 Filament: ABS 2.85mm
 
 Nozzle: 0.6mm
-
-Build Volume: 280 x 280 x 285 *
 
 # CR10 (Creality)
 
 Octoprint Address: **cr10.local**
 
+Build Volume: XYZ
+
 Filament: PLA 1.75mm
 
 Nozzle: 0.8mm
-
-Build Volume: XYZ
 
 # Duplicator
 
 Octoprint Address: ??
 
+Build Volume: XYZ
+
 Filament: ??
 
 Nozzle: ??
-
-Build Volume: XYZ
 
 # CreatBot
 
 Octoprint Address: **creatbot.local**
 
-Filament: ??
-
-Nozzle: ??
-
 Build Volume: XYZ
 
+Filament: PLA 2.85mm
 
+Nozzle: ??
