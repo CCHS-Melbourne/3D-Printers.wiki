@@ -2,9 +2,7 @@
 
 Marketplace (top right of window)
 
-Plugins > Community Plugins
-
-Select OctoPrint Connection
+Plugins > Community Plugins > OctoPrint Connection
 
 Close
 
@@ -16,20 +14,14 @@ Select printer from list eg. Creality > Creality CR-10S5
 
 Next
 
-
-
 Settings > Printer > Manage Printer
 
 Connect to Octoprint
 
-Select printer *
+Select printer (Note: Printers will not appear if your CCHS WiFi connection is set to Public)
 
-Request API key - it will take you a login for the octoprint server
+Request API key (will take you a login for the OctoPrint server
 
 Log in and accept the request
 
 Go back to Cura and click Connect
-
-WiFi Settings:
-
-Change the network profile of the cchs network to Private, else printers cannot be discovered.
