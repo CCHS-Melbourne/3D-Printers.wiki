@@ -1,8 +1,19 @@
+# OctoPrint:
+
+Octoprint Admin Password: Not uniform yet
+Octoprint User Password: Not uinform yet
+
+Note: WIP, not all Can we get rid of the User passwords? 
+
 # Taz 5 (Lulzbot)
 
 [Manual](https://www.lulzbot.com/content/downloads)
 
 Octoprint Address: **taz.local**
+
+Octoprint Admin Password: hackmelb
+
+Octoprint User Password: hackmelb
 
 Build Volume: 280 x 280 x 285mm *
 
