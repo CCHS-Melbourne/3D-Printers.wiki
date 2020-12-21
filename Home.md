@@ -1,4 +1,4 @@
-3D Printer Overview
+### 3D Printer Overview
 
 # Taz 2.1 (Lulzbot)
 
@@ -41,4 +41,3 @@ Nozzle: ??
 Build Volume: XYZ
 
 
-* Needs comfirmation
