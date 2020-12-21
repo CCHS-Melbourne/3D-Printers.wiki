@@ -34,7 +34,7 @@ Settings > Printer > Add Printer
 
 Select printer from list eg. Creality > Creality CR-10S5
 
-**Next**
+Review settings and click **Next**
 
 ***
 
