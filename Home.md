@@ -10,7 +10,7 @@
 
 [Manual](https://www.lulzbot.com/content/downloads)
 
-Octoprint Address: **taz.local**
+OctoPrint Address: **taz.local**
 
 Build Volume: 280 x 280 x 285mm
 
@@ -22,7 +22,7 @@ Nozzle: 0.6mm
 
 [Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
 
-Octoprint Address: **cr10.local**
+OctoPrint Address: **cr10.local**
 
 Build Volume: 500 x 500 x 500mm
 
@@ -34,7 +34,7 @@ Nozzle: 0.8mm
 
 [Manual](http://wanhao3dprinter.eu/wp-content/uploads/2014/03/Duplicator_4_4X_User_Manual.pdf)
 
-Octoprint Address: **duplicator.local** ??
+OctoPrint Address: **duplicator.local** ??
 
 Build Volume: 225 x 145 x 150mm
 
@@ -46,7 +46,7 @@ Nozzle: ??
 
 [Manual](https://www.creatbot.com/downloads/CreatBot_User_Manual_V7.2_DSeries_en.pdf)
 
-Octoprint Address: **creatbot.local**
+OctoPrint Address: **creatbot.local**
 
 Build Volume: 300 x 250 x 300mm
 
