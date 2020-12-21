@@ -16,7 +16,7 @@ Octoprint Address: **cr10.local**
 
 Filament: PLA 1.75mm
 
-Nozzle: ??
+Nozzle: 0.8mm
 
 Build Volume: XYZ
 
