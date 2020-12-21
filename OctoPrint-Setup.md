@@ -22,6 +22,8 @@ Close
 
 Settings > Printer > Add Printer
 
+![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer.jpg)
+
 Add Non-Networked Printer
 
 Select printer from list eg. Creality > Creality CR-10S5
@@ -33,6 +35,8 @@ Next
 ## 4) Connect Printer to OctoPrint
 
 Settings > Printer > Manage Printer
+
+![Manage Printers...](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Manage%20Printers.jpg)
 
 Connect to OctoPrint
 
