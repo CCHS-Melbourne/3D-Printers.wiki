@@ -12,7 +12,7 @@ Nozzle: 0.6mm
 
 # CR-10 (Creality)
 
-
+[Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
 
 Octoprint Address: **cr10.local**
 
