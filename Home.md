@@ -12,7 +12,7 @@ Note: Can we eliminate passwords for users?
 
 Octoprint Address: **taz.local**
 
-Build Volume: 280 x 280 x 285mm *
+Build Volume: 280 x 280 x 285mm
 
 Filament: ABS 2.85mm
 
