@@ -64,3 +64,5 @@ Log into OctoPrint and accept the request
 Go back to Cura and click **Connect**
 
 ![Click Connect](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2003%20-%20API%20Key.jpg)
+
+Done
