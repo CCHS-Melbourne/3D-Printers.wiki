@@ -18,9 +18,7 @@ Plugins > Community Plugins > OctoPrint Connection
 
 ![OctoPrint Connection](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20OctoPrint%20Plugin.jpg)
 
-**Install**
-
-**Close**
+**Install** (Requires exit and reload of Cura)
 
 ***
 
