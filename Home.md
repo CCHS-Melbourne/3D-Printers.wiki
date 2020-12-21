@@ -1,4 +1,4 @@
-# OctoPrint:
+# OctoPrint
 
 * Username: **cchs**
 
