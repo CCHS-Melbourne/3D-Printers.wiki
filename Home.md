@@ -6,6 +6,8 @@
 
 # OctoPrint
 
+Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the machines at the space, you will first need to install the Cura slicer on your laptop and connect it to a 3D printer via OctoPrint. Follow this link and we'll walk you through that setup process.
+
 [Set up Cura to print via OctoPrint](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup)
 
 ***
