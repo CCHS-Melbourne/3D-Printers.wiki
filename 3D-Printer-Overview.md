@@ -30,7 +30,7 @@ Octoprint Address: ??
 
 Build Volume: 225 x 145 x 150mm
 
-Filament: ??
+Filament: PLA
 
 Nozzle: ??
 
