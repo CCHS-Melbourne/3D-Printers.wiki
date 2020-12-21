@@ -1,10 +1,10 @@
 # OctoPrint:
 
-Octoprint Admin Password: hackmelb
+Username: cchs
 
-Octoprint User Password: hackmelb (not implemented yet)
+Password: hackmelb
 
-Note: Can we get rid of the passwords for users?
+Note: Can we eliminate passwords for users?
 
 # Taz 5 (Lulzbot)
 
