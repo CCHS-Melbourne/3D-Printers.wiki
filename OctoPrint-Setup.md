@@ -34,6 +34,8 @@ Settings > Printer > Add Printer
 
 Select printer from list eg. Creality > Creality CR-10S5
 
+![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer%20Interface.jpg)
+
 **Next**
 
 ***
