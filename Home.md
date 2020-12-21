@@ -22,9 +22,7 @@ Nozzle: 0.6mm
 
 [Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
 
-### Octoprint:
-
-Address: **cr10.local**
+Octoprint Address: **cr10.local**
 
 Build Volume: 500 x 500 x 500mm
 
