@@ -1,4 +1,6 @@
-# Taz 2.1 (Lulzbot)
+# Taz 3 (Lulzbot)
+
+[Manual](https://download.lulzbot.com/TAZ/3.1/documentation/2014Q1/LulzBot_TAZ_3.1-User_Manual-ebook.pdf)
 
 Octoprint Address: **taz.local**
 
@@ -8,7 +10,9 @@ Filament: ABS 2.85mm
 
 Nozzle: 0.6mm
 
-# CR10 (Creality)
+# CR-10 (Creality)
+
+
 
 Octoprint Address: **cr10.local**
 
@@ -32,10 +36,12 @@ Nozzle: ??
 
 # CreatBot DX
 
+[Manual](https://www.creatbot.com/downloads/CreatBot_User_Manual_V7.2_DSeries_en.pdf)
+
 Octoprint Address: **creatbot.local**
 
 Build Volume: 300 x 250 x 300mm
 
 Filament: PLA 2.85mm
 
-Nozzle: ??
+Nozzle: 0.6mm
