@@ -8,10 +8,6 @@
 
 [Set up Cura to print via OctoPrint](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup)
 
-* Username: **cchs**
-
-* Password: **hackmelb**
-
 ***
 
 # Taz 5 (Lulzbot)
