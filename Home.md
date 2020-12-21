@@ -38,8 +38,6 @@ Nozzle: 0.8mm
 
 Octoprint Address: **duplicator.local** ??
 
-### Specs:
-
 Build Volume: 225 x 145 x 150mm
 
 Filament: PLA
