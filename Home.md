@@ -4,7 +4,7 @@ Octoprint Admin Password: hackmelb
 
 Octoprint User Password: hackmelb (not implemented yet)
 
-Note: WIP, not all Can we get rid of the passwords for users? 
+Note: Can we get rid of the passwords for users?
 
 # Taz 5 (Lulzbot)
 
