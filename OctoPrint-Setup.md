@@ -20,11 +20,11 @@ _____
 
 Settings > Printer > Manage Printer
 
-Connect to Octoprint
+Connect to OctoPrint
 
 Select printer (Note: Printers will not appear if your CCHS WiFi connection is set to Public)
 
-Request API key (will take you a login for the OctoPrint server
+Request API key (will take you a login for the OctoPrint server)
 
 Log in and accept the request
 
