@@ -4,7 +4,7 @@
 
 ## 1) Install the OctoPrint Plugin
 
-Marketplace (top right of window)
+Marketplace (top right of Cura window)
 
 Plugins > Community Plugins > OctoPrint Connection
 
