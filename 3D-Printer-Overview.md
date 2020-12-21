@@ -10,13 +10,13 @@ Filament: ABS 2.85mm
 
 Nozzle: 0.6mm
 
-# CR-10 (Creality)
+# CR-10 S5 (Creality)
 
 [Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
 
 Octoprint Address: **cr10.local**
 
-Build Volume: XYZ
+Build Volume: 500 x 500 x 500mm
 
 Filament: PLA 1.75mm
 
