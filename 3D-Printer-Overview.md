@@ -2,7 +2,7 @@
 
 Octoprint Address: **taz.local**
 
-Build Volume: 280 x 280 x 285 *
+Build Volume: 280 x 280 x 285mm *
 
 Filament: ABS 2.85mm
 
@@ -28,11 +28,11 @@ Filament: ??
 
 Nozzle: ??
 
-# CreatBot
+# CreatBot DX
 
 Octoprint Address: **creatbot.local**
 
-Build Volume: XYZ
+Build Volume: 300 x 250 x 300mm
 
 Filament: PLA 2.85mm
 
