@@ -10,7 +10,9 @@ Plugins > Community Plugins > OctoPrint Connection
 
 Close
 
-_____
+__
+***
+
 
 ## 2) Add a Printer
 
