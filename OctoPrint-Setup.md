@@ -6,6 +6,8 @@ Plugins > Community Plugins > OctoPrint Connection
 
 Close
 
+_____
+
 Settings > Printer > Add Printer
 
 Add Non-Networked Printer
@@ -13,6 +15,8 @@ Add Non-Networked Printer
 Select printer from list eg. Creality > Creality CR-10S5
 
 Next
+
+_____
 
 Settings > Printer > Manage Printer
 
@@ -23,5 +27,7 @@ Select printer (Note: Printers will not appear if your CCHS WiFi connection is s
 Request API key (will take you a login for the OctoPrint server
 
 Log in and accept the request
+
+_____
 
 Go back to Cura and click Connect
