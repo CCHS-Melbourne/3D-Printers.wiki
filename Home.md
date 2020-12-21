@@ -1,3 +1,9 @@
+# Overview
+
+3D printing at CCHS has been organised with the aim of prioritising reliability over flexibility. We have a number of printers set up with documented processes which are known to work well with each machine. By sticking to the lit path you have the best chance of achieving a successful print without damaging the machines. Stray from the path and fiery doom awaits.
+
+***
+
 # OctoPrint
 
 [Set up Cura to print via OctoPrint](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup)
