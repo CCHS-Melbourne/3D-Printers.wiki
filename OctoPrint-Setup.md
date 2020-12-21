@@ -1,6 +1,6 @@
 ### In Cura:
 
-## 1) Install the OctoPrint plugin
+## 1) Install the OctoPrint Plugin
 
 Marketplace (top right of window)
 
@@ -10,7 +10,7 @@ Close
 
 _____
 
-## 2) Add a printer
+## 2) Add a Printer
 
 Settings > Printer > Add Printer
 
