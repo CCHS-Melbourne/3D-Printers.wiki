@@ -36,7 +36,7 @@ Nozzle: 0.8mm
 
 [Manual](http://wanhao3dprinter.eu/wp-content/uploads/2014/03/Duplicator_4_4X_User_Manual.pdf)
 
-Octoprint Address: ??
+Octoprint Address: **duplicator.local** ??
 
 ### Specs:
 
