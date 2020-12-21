@@ -37,6 +37,6 @@ Request API key (will take you a login for the OctoPrint server)
 Log in and accept the request
 
 * Username: cchs
-* Password: hackcchs
+* Password: hackmelb
 
 Go back to Cura and click Connect
