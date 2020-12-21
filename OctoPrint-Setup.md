@@ -40,7 +40,7 @@ Select printer from list eg. Creality > Creality CR-10S5
 
 ## 4) Connect Printer to OctoPrint
 
-Settings > Printer > Manage Printer
+Settings > Printer > Manage Printers...
 
 ![Manage Printers...](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Manage%20Printers.jpg)
 
