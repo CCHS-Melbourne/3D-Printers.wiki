@@ -1,6 +1,6 @@
-# Taz 4 (Lulzbot)
+# Taz 5 (Lulzbot)
 
-[Manual](https://download.lulzbot.com/TAZ/3.1/documentation/2014Q1/LulzBot_TAZ_3.1-User_Manual-ebook.pdf)
+[Manual](https://www.lulzbot.com/content/downloads)
 
 Octoprint Address: **taz.local**
 
