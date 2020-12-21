@@ -38,7 +38,7 @@ Connect to OctoPrint
 
 Select printer (Note: Printers will not appear if your CCHS WiFi connection is set to Public)
 
-Request API key (will take you a login for the OctoPrint server)
+**Request** API key (will take you a login for the OctoPrint server)
 
 ![Request API key](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2002%20-%20Connect%20to%20OctoPrint.jpg)
 
