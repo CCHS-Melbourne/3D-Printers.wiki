@@ -1,5 +1,3 @@
-# 3D Printer Overview
-
 # Taz 2.1 (Lulzbot)
 
 Octoprint Address: **taz.local**
