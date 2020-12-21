@@ -1,5 +1,7 @@
 # OctoPrint
 
+[OctoPrint Setup](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup)
+
 * Username: **cchs**
 
 * Password: **hackmelb**
