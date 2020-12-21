@@ -30,13 +30,13 @@ Settings > Printer > Add Printer
 
 ![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer.jpg)
 
-**Add Non-Networked Printer**
+**Add a Non-Networked Printer**
 
 ![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer%20Interface.jpg)
 
 Select printer from list eg. Creality > Creality CR-10S5
 
-**Next**
+**Add**
 
 ***
 
