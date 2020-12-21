@@ -24,7 +24,7 @@ Plugins > Community Plugins > OctoPrint Connection
 
 ## 3) Add a Printer
 
-Settings > Printer > Add Printer
+Settings > Printer > Add Printer...
 
 ![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer.jpg)
 
