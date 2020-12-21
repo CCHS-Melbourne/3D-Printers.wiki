@@ -1,22 +1,22 @@
-Welcome to the 3DPrinters wiki!
+3D Printer Overview
 
-# Taz (Lulzbot)
+# Taz 2.1 (Lulzbot)
 
-Octoprint Address: taz.local
+Octoprint Address: **taz.local**
 
 Filament: ABS 2.85mm
 
-Nozzle:
+Nozzle: 0.6mm
 
-Build Volume: XYZ
+Build Volume: 280 x 280 x 285 *
 
 # CR10 (Creality)
 
-Octoprint Address: cr10.local
+Octoprint Address: **cr10.local**
 
-Filament:
+Filament: PLA 1.75mm
 
-Nozzle:
+Nozzle: ??
 
 Build Volume: XYZ
 
@@ -24,18 +24,21 @@ Build Volume: XYZ
 
 Octoprint Address: ??
 
-Filament:
+Filament: ??
 
-Nozzle:
+Nozzle: ??
 
 Build Volume: XYZ
 
 # CreatBot
 
-Octoprint Address: creatbot.local
+Octoprint Address: **creatbot.local**
 
-Filament:
+Filament: ??
 
-Nozzle:
+Nozzle: ??
 
 Build Volume: XYZ
+
+
+* Needs comfirmation
