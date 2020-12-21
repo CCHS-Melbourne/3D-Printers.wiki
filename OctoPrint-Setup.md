@@ -14,7 +14,7 @@ Marketplace (top-right of Cura window)
 
 Plugins > Community Plugins > OctoPrint Connection
 
-Close
+**Close**
 
 ***
 
@@ -28,7 +28,7 @@ Settings > Printer > Add Printer
 
 Select printer from list eg. Creality > Creality CR-10S5
 
-Next
+**Next**
 
 ***
 
