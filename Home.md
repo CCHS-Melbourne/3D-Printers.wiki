@@ -1,6 +1,6 @@
 # OctoPrint
 
-[OctoPrint Setup](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup)
+[OctoPrint Setup](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup) (Set up Cura to print via OctoPrint)
 
 * Username: **cchs**
 
