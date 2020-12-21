@@ -24,7 +24,7 @@ Settings > Printer > Add Printer
 
 ![Add Printer](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Add%20Printer.jpg)
 
-Add Non-Networked Printer
+**Add Non-Networked Printer**
 
 Select printer from list eg. Creality > Creality CR-10S5
 
@@ -38,7 +38,7 @@ Settings > Printer > Manage Printer
 
 ![Manage Printers...](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Manage%20Printers.jpg)
 
-Connect to OctoPrint
+**Connect to OctoPrint**
 
 Select printer (Note: Printers will not appear if your CCHS WiFi connection is set to Public)
 
@@ -53,6 +53,6 @@ Log into OctoPrint and accept the request
 
 ![Click Accept](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2001%20-%20Allow%20Request.jpg)
 
-Go back to Cura and click Connect
+Go back to Cura and click **Connect**
 
 ![Click Connect](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2003%20-%20API%20Key.jpg)
