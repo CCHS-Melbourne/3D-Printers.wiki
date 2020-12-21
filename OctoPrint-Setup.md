@@ -10,7 +10,7 @@ Open Cura (Cura can be slow to load)
 
 ## 2) Install the OctoPrint Plugin
 
-Marketplace (top-right of Cura window)
+**Marketplace** (top-right of Cura window)
 
 ![Marketplace](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Marketplace.jpg)
 
