@@ -6,6 +6,8 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 [Download and Install Cura](https://ultimaker.com/software/ultimaker-cura)
 
+[Download and Install Cura]<a href="https://ultimaker.com/software/ultimaker-cura" target="_blank">example</a>
+
 ***
 
 ## 1) Install the OctoPrint Plugin
