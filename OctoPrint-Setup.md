@@ -22,7 +22,7 @@ Select printer from list eg. Creality > Creality CR-10S5
 
 Next
 
-_____
+***
 
 ## 3) Connect Printer to OctoPrint
 
