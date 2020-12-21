@@ -1,4 +1,4 @@
-Each 3D printer at CCHS is accessible via an OctoPrint server. To print on machines at the space, you will first need to install the Cura slicer on your laptop and configure it to print to a 3D printer via OctoPrint.
+Each 3D printer at CCHS is accessible via an OctoPrint server. To print on machines at the space, you will first need to install the Cura slicer on your laptop and connect it to a 3D printer via OctoPrint.
 
 ***
 
