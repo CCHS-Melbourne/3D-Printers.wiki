@@ -40,7 +40,7 @@ Request API key (will take you a login for the OctoPrint server)
 
 ![Request API key](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2002%20-%20Connect%20to%20OctoPrint.jpg)
 
-Log in and accept the request
+Log into OctoPrint and accept the request
 
 * Username: cchs
 * Password: hackmelb
