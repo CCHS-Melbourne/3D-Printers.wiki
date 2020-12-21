@@ -2,13 +2,13 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 ***
 
-## In Cura:
+## 1) Download and Install Cura
 
-[Download and Install Cura](https://ultimaker.com/software/ultimaker-cura)
+[Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
 ***
 
-## 1) Install the OctoPrint Plugin
+## 2) Install the OctoPrint Plugin
 
 Marketplace (top-right of Cura window)
 
@@ -18,7 +18,7 @@ Close
 
 ***
 
-## 2) Add a Printer
+## 3) Add a Printer
 
 Settings > Printer > Add Printer
 
@@ -30,7 +30,7 @@ Next
 
 ***
 
-## 3) Connect Printer to OctoPrint
+## 4) Connect Printer to OctoPrint
 
 Settings > Printer > Manage Printer
 
