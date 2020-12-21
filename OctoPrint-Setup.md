@@ -12,6 +12,8 @@ Open Cura (Cura can be slow to load)
 
 Marketplace (top-right of Cura window)
 
+![Marketplace](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Marketplace.jpg)
+
 Plugins > Community Plugins > OctoPrint Connection
 
 **Close**
