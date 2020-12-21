@@ -4,7 +4,7 @@
 
 * Password: **hackmelb**
 
-Note: Can we eliminate passwords for users?
+***
 
 # Taz 5 (Lulzbot)
 
