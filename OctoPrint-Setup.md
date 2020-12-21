@@ -2,6 +2,8 @@
 
 [Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
+![Windows, Mac and Linux](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20Download.jpg)
+
 Open Cura (Cura can be slow to load)
 
 ***
