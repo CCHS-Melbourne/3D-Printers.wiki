@@ -44,7 +44,9 @@ Settings > Printer > Manage Printer
 
 ![Manage Printers...](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Manage%20Printers.jpg)
 
-**Connect to OctoPrint**
+**Connect OctoPrint**
+
+![Connect OctoPrint](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Connect%20OctoPrint.jpg)
 
 Select printer (Note: Printers will not appear if your CCHS WiFi connection is set to Public)
 
