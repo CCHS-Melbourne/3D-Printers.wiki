@@ -1,8 +1,8 @@
 # OctoPrint:
 
-Username: cchs
+Username: **cchs**
 
-Password: hackmelb
+Password: **hackmelb**
 
 Note: Can we eliminate passwords for users?
 
