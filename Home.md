@@ -1,20 +1,16 @@
 # OctoPrint:
 
-Octoprint Admin Password: Not uniform yet
+Octoprint Admin Password: hackmelb
 
-Octoprint User Password: Not uinform yet
+Octoprint User Password: hackmelb (not implemented yet)
 
-Note: WIP, not all Can we get rid of the User passwords? 
+Note: WIP, not all Can we get rid of the passwords for users? 
 
 # Taz 5 (Lulzbot)
 
 [Manual](https://www.lulzbot.com/content/downloads)
 
 Octoprint Address: **taz.local**
-
-Octoprint Admin Password: hackmelb
-
-Octoprint User Password: hackmelb
 
 Build Volume: 280 x 280 x 285mm *
 
@@ -30,10 +26,6 @@ Nozzle: 0.6mm
 
 Address: **cr10.local**
 
-Admin Password:
-
-User Password: 
-
 Build Volume: 500 x 500 x 500mm
 
 Filament: PLA 1.75mm
@@ -45,6 +37,8 @@ Nozzle: 0.8mm
 [Manual](http://wanhao3dprinter.eu/wp-content/uploads/2014/03/Duplicator_4_4X_User_Manual.pdf)
 
 Octoprint Address: ??
+
+### Specs:
 
 Build Volume: 225 x 145 x 150mm
 
