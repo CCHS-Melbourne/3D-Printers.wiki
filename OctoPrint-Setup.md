@@ -1,4 +1,6 @@
-### In Cura:
+## In Cura:
+
+[Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
 ## 1) Install the OctoPrint Plugin
 
