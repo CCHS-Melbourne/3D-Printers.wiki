@@ -46,9 +46,9 @@ OctoPrint Address: **duplicator.local** ??
 
 Build Volume: 225 x 145 x 150mm
 
-Filament: PLA
+Filament: PLA Ø??
 
-Nozzle: ??
+Nozzle: 0.4mm ??
 
 # CreatBot DX
 
