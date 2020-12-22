@@ -1,6 +1,6 @@
 # Overview
 
-3D printing at CCHS has been organised with the aim of prioritising ease of use and reliability. We have a number of printers set up with documented processes which are known to work well with each machine. By sticking to the lit path you have the best chance of achieving a successful print without damaging the machines. Stray from the path and fiery doom awaits.
+3D printing at CCHS has been organised with the aim of prioritising ease of use and reliability. We have a number of printers set up with documented processes which are known to work well with each machine. By sticking to the lit path you have the best chance of achieving a successful prints without damaging the machines. Stray from the path and fiery doom awaits.
 
 ***
 
