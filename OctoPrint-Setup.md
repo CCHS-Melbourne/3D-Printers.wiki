@@ -10,7 +10,7 @@ Open Cura (Cura can be slow to load the first time)
 
 ### For Taz 5 (LulzBot):
 
-[Cura LulzBot Edition](https://www.lulzbot.com/cura#download)
+[Cura LulzBot Edition download link](https://www.lulzbot.com/cura#download)
 
 Note: Cura LulzBot Edition comes with the OctoPrint Connection plugin pre-installed, so skip to [Step 3](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#3-add-a-printer) after installation.
 
