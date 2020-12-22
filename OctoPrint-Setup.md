@@ -1,13 +1,18 @@
 ## 1) Download and Install Cura
 
+For Creality CR-10S5, Dublicator 4, CreatBot DX:
+
 [Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
 ![Windows, Mac and Linux](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Download.jpg)
 
 Open Cura (Cura can be slow to load the first time)
 
-Note: To print with the Taz 5 (LulzBot), download and install their version of [Cura LulzBot Edition](https://www.lulzbot.com/cura#download).
-Cura LulzBot Edition comes with the OctoPrint Connection plugin pre-installed, so skip to [Step 3](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#3-add-a-printer) after installation.
+For Taz 5 (LulzBot):
+
+[Cura LulzBot Edition](https://www.lulzbot.com/cura#download)
+
+Note: Cura LulzBot Edition comes with the OctoPrint Connection plugin pre-installed, so skip to [Step 3](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#3-add-a-printer) after installation.
 
 ***
 
