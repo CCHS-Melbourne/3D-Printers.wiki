@@ -1,6 +1,6 @@
 ## 1) Download and Install Cura
 
-For Creality CR-10S5, Dublicator 4, CreatBot DX:
+### For Creality CR-10S5, Dublicator 4, CreatBot DX:
 
 [Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
@@ -8,7 +8,7 @@ For Creality CR-10S5, Dublicator 4, CreatBot DX:
 
 Open Cura (Cura can be slow to load the first time)
 
-For Taz 5 (LulzBot):
+### For Taz 5 (LulzBot):
 
 [Cura LulzBot Edition](https://www.lulzbot.com/cura#download)
 
