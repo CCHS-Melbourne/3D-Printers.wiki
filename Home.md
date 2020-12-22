@@ -20,7 +20,7 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 OctoPrint Address: **taz.local**
 
-Build Volume: 280 x 280 x 285mm
+Build Volume: 290 x 275 x 250mm
 
 Filament: ABS 2.85mm
 
