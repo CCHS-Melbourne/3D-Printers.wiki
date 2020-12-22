@@ -8,4 +8,4 @@ Do not make changes (eg. filament type and nozzle sizes) without consulting othe
 
 - If you want to get experimental (eg. exotic materials), do not use the production machines for your experiments. There are several machines scattered around the space that can set up and used for general hackery.
 
-- If you find these rules too restrictive for your needs, it may be  time to invest in your own printer.
+- If you find these conditions too restrictive for your needs, it may be time to invest in your own printer.
