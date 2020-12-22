@@ -4,7 +4,9 @@
 
 ![Windows, Mac and Linux](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/Cura%20-%20Download.jpg)
 
-Open Cura (Cura can be slow to load)
+Open Cura (Cura can be slow to load the first time)
+
+Note: If you want to print with the Taz 5 (LulzBot), download and install their version of [Cura LulzBot Edition](https://www.lulzbot.com/cura#download).
 
 ***
 
