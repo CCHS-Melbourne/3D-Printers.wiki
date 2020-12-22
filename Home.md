@@ -14,10 +14,10 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 # Printers
 
-## Taz 5 (Lulzbot)
+### [Taz 5 (Lulzbot)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Taz-5-(LulzBot))
 
-## [CR-10 S5 (Creality)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CR-10S5-(Creality))
+### [CR-10 S5 (Creality)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CR-10S5-(Creality))
 
-## [Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
+### [Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
 
-## [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
+### [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
