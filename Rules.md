@@ -2,7 +2,7 @@ Printers are not to be left running overnight / without people present.
 
 Please report issues in the 'Issues' tab. If a nozzle is clogged we need to know about it. Format your issue titles with the printer name first.
 
-Filament at the space is considered 'free' to use, we have _lot_ of it. If you find yourself using an unusually large amount of filament, please consider replacing what you use.
+Filament at the space is considered free to use, we have _lot_ of it. If you find yourself using an unusually large amount of filament, please consider replacing what you use.
 
 Do not make changes (eg. filament type and nozzle sizes) without consulting other members of the space about your proposed change. Machines and profiles are set up and documented for a particular filament type in the interest of reliability. Assume it's set up how it is because that's what works well with that machine.
 
