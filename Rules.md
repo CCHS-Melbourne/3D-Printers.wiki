@@ -4,6 +4,6 @@
 
 * Do not make changes (eg. filament type and nozzle sizes) without consulting other members of the space about your proposed change. Machines and profiles are set up and documented for a particular filament type in the interest of reliability. Assume it's set up how it is because that's what works well with that machine.
 
-** If you want to get experimental (eg. exotic materials), do not use the production machines for your experiments. There are several machines scattered around the space that can set up and used for general hackery.
+- If you want to get experimental (eg. exotic materials), do not use the production machines for your experiments. There are several machines scattered around the space that can set up and used for general hackery.
 
-** If you find these rules too restrictive for your needs, it may be  time to invest in your own printer.
+- If you find these rules too restrictive for your needs, it may be  time to invest in your own printer.
