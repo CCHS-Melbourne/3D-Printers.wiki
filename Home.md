@@ -16,28 +16,8 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 ## Taz 5 (Lulzbot)
 
-[Manual](https://www.lulzbot.com/content/downloads)
-
-OctoPrint Address: **taz.local**
-
-Build Volume: 290 x 275 x 250mm
-
-Filament: ABS 2.85mm
-
-Nozzle: 0.6mm
-
 ## [CR-10 S5 (Creality)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CR-10S5-(Creality))
 
-## Duplicator 4 (Wanhao)
-
-[Manual](http://wanhao3dprinter.eu/wp-content/uploads/2014/03/Duplicator_4_4X_User_Manual.pdf)
-
-OctoPrint Address: **duplicator.local** ??
-
-Build Volume: 225 x 145 x 150mm
-
-Filament: PLA Ø??
-
-Nozzle: 0.4mm ??
+## [Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
 
 ## [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
