@@ -1,3 +1,5 @@
+![OctoPrint Logo](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%20-%20Logo.png)
+
 ## 1) Download and Install Cura
 
 ### For Creality CR-10S5, Duplicator 4, CreatBot DX:
