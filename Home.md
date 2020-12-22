@@ -12,7 +12,7 @@ Each 3D printer at CCHS is accessible via an OctoPrint server. To print on the m
 
 ***
 
-#Issues
+# Issues
 
 Please make liberal use of the [Issues](https://github.com/CCHS-Melbourne/3DPrinters/issues) tab above to report all faults, concerns, and otherwise. If we don't know about it, we can't fix it. Issues may include mismatches between documentation and reality - please let us know so we can improve.
 
