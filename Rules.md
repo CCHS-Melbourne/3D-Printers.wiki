@@ -4,7 +4,7 @@ Please report issues in the 'Issues' tab. If a nozzle is clogged we need to know
 
 Filament at the space is considered free to use, we have _lot_ of it. If you find yourself using an unusually large amount of filament, please consider replacing what you use.
 
-Do not make changes (eg. filament type and nozzle sizes) without consulting other members of the space about your proposed change. Machines and profiles are set up and documented for a particular filament type in the interest of ease of use and reliability. Assume it's set up how it is because that's what works well with that machine.
+Do not make changes (eg. filament type and nozzle sizes) without consulting other members of the space about your proposed change. Machines and profiles are set up and documented for a particular filament type in the interest of ease of use and reliability. Assume the machines are set up how they are because that's what works well with that machine.
 
 - If you want to get experimental (eg. exotic materials), do not use the production machines for your experiments. There are several machines scattered around the space that can set up and used for general hackery.
 
