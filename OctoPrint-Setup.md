@@ -1,6 +1,6 @@
 ## 1) Download and Install Cura
 
-### For Creality CR-10S5, Dublicator 4, CreatBot DX:
+### For Creality CR-10S5, Duplicator 4, CreatBot DX:
 
 [Cura Download Link](https://ultimaker.com/software/ultimaker-cura)
 
