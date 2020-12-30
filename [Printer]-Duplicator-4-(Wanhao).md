@@ -7,3 +7,5 @@ Build Volume: 225 x 145 x 150mm
 Filament: PLA Ø??
 
 Nozzle: 0.4mm ??
+
+Dual Extruder (one operational)
