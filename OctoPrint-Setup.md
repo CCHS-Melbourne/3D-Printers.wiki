@@ -40,9 +40,9 @@ Download Profile:
 
 [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/CreatBot%20DX/Cura%20Profile%20-%20CreatBot%20DX.zip)
 
-Creality CR-10 (Already in Cura, skip to Step 4)
+Creality CR-10 (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
 
-Duplicator 4 (Already in Cura, skip to Step 4)
+Duplicator 4 (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
 
 Copy contents of the Zip to the Cura Resources folder: C:\Program Files\Ultimaker Cura 4.8.0\resources
 
