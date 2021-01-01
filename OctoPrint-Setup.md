@@ -34,10 +34,15 @@ Plugins > Community Plugins > OctoPrint Connection
 
 ## 3) Add Printer Profile
 
-### For CreatBot DX, Taz 5 (Creality CR-10 and Duplicator 4 profiles are already in Cura)
+Download Profile:
 
-Download Profile: [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/CreatBot%20DX/Cura%20Profile%20-%20CreatBot%20DX.zip), [Taz 5](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/Taz%205/Cura%20Profile%20-%20Taz%205.zip)
+[Taz 5](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/Taz%205/Cura%20Profile%20-%20Taz%205.zip)
 
+[CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/CreatBot%20DX/Cura%20Profile%20-%20CreatBot%20DX.zip)
+
+Creality CR-10 (Already in Cura, skip to Step 4)
+
+Duplicator 4 (Already in Cura, skip to Step 4)
 
 Copy contents of the Zip to the Cura Resources folder: C:\Program Files\Ultimaker Cura 4.8.0\resources
 
