@@ -18,6 +18,12 @@ Menu (Click the wheel) > Prepare > Bed Levelling
 
 BLTouch bed levelling process will then sample 25 points on the bed to create the matrix. (5 mins)
 
-Then Store Settings (This step may not be necessary)
+Menu > Control > Store Settings (This step may not be necessary)
 
 Done
+
+### Z-Offset Adjustment
+
+Do the things
+
+Then the other things.
