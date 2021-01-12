@@ -15,5 +15,9 @@ The BLTouch sensor is the red glowing probe connected to the head of the CR 10 3
 ### Bed Levelling Procedure
 
 Menu (Click the wheel) > Prepare > Bed Levelling
-BLTouch bed levelling process will occur
+
+BLTouch bed levelling process will then sample 25 points on the bed to creat the matrix. (5 mins)
+
 Then Store Settings (This step may not be necessary)
+
+Done
