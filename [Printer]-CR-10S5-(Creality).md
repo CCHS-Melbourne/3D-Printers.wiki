@@ -24,6 +24,12 @@ Done
 
 ### Z-Offset Adjustment
 
-Do the things
+If after levelling the first layer thickness is not correct, the Z-Offset may need to be adjusted.
 
-Then the other things.
+To adjust the offset:
+
+Menu > Control > Motion > Z Offset
+
+Adjust the value of the offset with the knob.
+
+Note: The value in the Z-Offset are not in any discernable units.
