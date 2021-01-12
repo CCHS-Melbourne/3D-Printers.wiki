@@ -23,8 +23,6 @@ The BLTouch sensor is the red glowing probe connected to the head of the CR 10 3
 
 If after levelling the first layer thickness is not correct, the Z-Offset may need to be adjusted.
 
-To adjust the offset: **Menu > Control > Motion > Z Offset**
-
-Adjust the value of the offset with the knob.
-
-Save setting: **Menu > Control > Store Settings**
+* To adjust the offset: **Menu > Control > Motion > Z Offset**
+* Adjust the value of the offset with the knob.
+* Save setting: **Menu > Control > Store Settings**
