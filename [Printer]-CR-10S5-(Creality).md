@@ -14,19 +14,19 @@ The BLTouch sensor is the red glowing probe connected to the head of the CR 10 3
 
 ### Bed Levelling Procedure
 
-Preheat the bed: Menu > Prepare > Preheat PLA > Preheat PLA Bed
+Preheat the bed: **Menu > Prepare > Preheat PLA > Preheat PLA Bed**
 
 Bed level procedure: Menu (Click the wheel) > Prepare > Bed Levelling
 
 BLTouch bed levelling process will then sample 25 points on the bed to create the matrix. (5 mins)
 
-Save setting: Menu > Control > Store Settings (This step may not be necessary)
+Save setting: **Menu > Control > Store Settings** (This step may not be necessary)
 
 
 ### Z-Offset Adjustment
 
 If after levelling the first layer thickness is not correct, the Z-Offset may need to be adjusted.
 
-To adjust the offset: Menu > Control > Motion > Z Offset
+To adjust the offset: **Menu > Control > Motion > Z Offset**
 
 Adjust the value of the offset with the knob.
