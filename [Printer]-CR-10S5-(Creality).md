@@ -12,4 +12,8 @@ Nozzle: 0.8mm
 
 The BLTouch sensor is the red glowing probe connected to the head of the CR 10 3D printer. The probe records a matrix of height data across the bed which is used to adjust Z-height on-the-fly while printing to keep the extruder a consistent distance from the bed. Theoretically, manual bed levelling is no longer required. However, if issues consistent with the bed being out-of-level are occurring, then recalibration of the sensor data may be required.
 
-[BLTouch calibration guide or link needed]
+### Bed Levelling Procedure
+
+Menu (Click the wheel) > Prepare > Bed Levelling
+BLTouch bed levelling process will occur
+Then Store Settings (This step may not be necessary)
