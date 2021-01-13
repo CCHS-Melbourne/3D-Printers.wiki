@@ -26,3 +26,10 @@ If after levelling the first layer thickness is not correct, the Z-Offset may ne
 * To adjust the offset: **Menu > Control > Motion > Z Offset**
 * Adjust the value of the offset with the knob.
 * Save setting: **Menu > Control > Store Settings**
+
+## Bed Adhesion (PLA)
+
+We get consistent bed adhesion with using the blue painter's tape.
+
+    - Bed Temp XX°
+    - Nozzle Temp XXX°
