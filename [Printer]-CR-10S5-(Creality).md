@@ -33,3 +33,5 @@ We get consistent bed adhesion using blue painter's tape on glass.
 
     Bed Temp - XX°
     Nozzle Temp - XXX°
+    Nozzle Ø - 0.8mm
+
