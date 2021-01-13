@@ -31,5 +31,5 @@ If after levelling the first layer thickness is not correct, the Z-Offset may ne
 
 We get consistent bed adhesion with using the blue painter's tape.
 
-    - Bed Temp XX°
-    - Nozzle Temp XXX°
+    Bed Temp - XX°
+    Nozzle Temp - XXX°
