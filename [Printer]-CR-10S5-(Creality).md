@@ -29,7 +29,7 @@ If after levelling the first layer thickness is not correct, the Z-Offset may ne
 
 ## Bed Adhesion (PLA)
 
-We get consistent bed adhesion with using the blue painter's tape.
+We get consistent bed adhesion using blue painter's tape on glass.
 
     Bed Temp - XX°
     Nozzle Temp - XXX°
