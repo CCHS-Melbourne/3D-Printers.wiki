@@ -32,7 +32,7 @@ If after levelling the first layer thickness is not correct, the Z-Offset may ne
 We get consistent bed adhesion using blue painter's tape on glass.
 
     Bed Temp: 50°
-    Nozzle Temp: 2XX°
+    Nozzle Temp: 200°
     Nozzle Ø - 0.8mm
     1st Layer Thickness: < 0.30mm
 
