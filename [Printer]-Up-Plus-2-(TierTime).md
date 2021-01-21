@@ -10,7 +10,7 @@ Build Volume: 138 x 138 x 135
 Filament: ABS 1.75mm
 
 
-Nozzle: 0.4mm(?)
+Nozzle: 0.4mm
 
 
 ### Software
