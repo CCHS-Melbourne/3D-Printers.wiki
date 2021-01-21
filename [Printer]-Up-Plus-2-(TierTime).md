@@ -15,6 +15,6 @@ Nozzle: 0.4mm(?)
 
 ### Software
 
-The Up Plus 2 runs on proprietary software which is the only way known to communicate with the printer. While it is possible to produce G-Code in other slicers for the Up Plus 2, UP Studio will still be required to send that file to the printer.
+The Up Plus 2 runs on proprietary software which is the only way to communicate with the printer. While it appears possible to produce G-Code in other slicers for the Up Plus 2, UP Studio will still be required to send that file to the printer.
 
-Slicer: [**UP Studio**](https://www.3dprintingsolutions.com.au/Support/Manuals-and-Software-Downloads)
+Slicer: [UP Studio](https://www.3dprintingsolutions.com.au/Support/Manuals-and-Software-Downloads)
