@@ -1,6 +1,9 @@
 [Manual](https://up3d-dev.github.io/downloads/docs/UP%20Plus%202%20users%204.6.5.pdf)
+
 Build Volume: 138 x 138 x 135
+
 Filament: ABS 1.75mm
+
 Nozzle: 0.4mm(?)
 
 ### Software
