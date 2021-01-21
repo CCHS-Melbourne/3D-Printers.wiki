@@ -1,6 +1,9 @@
 [Manual](https://up3d-dev.github.io/downloads/docs/UP%20Plus%202%20users%204.6.5.pdf)
 
 
+OctoPrint: It is not possible to run this printer via an OctoPrint server. 
+
+
 Build Volume: 138 x 138 x 135
 
 
