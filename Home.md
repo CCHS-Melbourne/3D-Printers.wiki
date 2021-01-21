@@ -27,3 +27,5 @@ You are encouraged to make liberal use of the [Issues](https://github.com/CCHS-M
 [Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
 
 [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
+
+[Up Plus 2 (TierTime)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Up-Plus-2-(TierTime))
