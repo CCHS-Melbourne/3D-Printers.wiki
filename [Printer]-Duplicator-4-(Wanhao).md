@@ -9,3 +9,5 @@ Filament: PLA Ø??
 Nozzle: 0.4mm ??
 
 Dual Extruder (one operational)
+
+Parts replacement site: https://www.wanhaouk.com/collections/d4-heaters-thermistors-and-electronics
