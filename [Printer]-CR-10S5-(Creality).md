@@ -29,9 +29,9 @@ If after levelling the first layer thickness is not correct, the Z-Offset may ne
 
 ## Bed Adhesion (PLA)
 
-For consistent bed adhesion using blue painter's tape on glass:
-
 Note: The painters tape ages quickly and will stop adhering. Given the large bed size, this is not a viable long term solution.
+
+For bed adhesion using blue painter's tape on glass:
 
     Bed Temp: 50°
     Nozzle Temp: 200°
