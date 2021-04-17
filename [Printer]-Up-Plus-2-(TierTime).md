@@ -24,7 +24,7 @@ Download: [UP Studio for PC and Mac](https://www.tiertime.com/software/)
 
 ## Changing Filament:
 
-1. In the Up Studio software, open the maintenance tab (Lower-left hand side).
+1. In Up Studio, open the maintenance tab (Lower-left hand side).
 2. Click on the 'Withdraw' button.
 
     The printer will then preheat the nozzle to extrusion temp before backing the filament out of the hot end.
