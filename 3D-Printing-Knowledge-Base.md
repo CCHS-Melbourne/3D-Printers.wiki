@@ -5,3 +5,11 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 * Preheating can save time by allowing you to continue to set up the print and have it already at or near the print temp when you are ready to go.
 * Preheating the hot-end is necessary when changing filament or nozzle.
 * The print bed should be pre-heated before calibrating.
+
+***
+
+## Cooldown
+
+Never turn off a printer while the hot end is still hot.
+
+The key issue here is that the cold end fan (the fan cooling the heatsink above the hot end) will turn off. Without it running, the filiment in the tube in the cold end can heat to melting temperature and will clog. Typically, disassembly is required to fix this.
