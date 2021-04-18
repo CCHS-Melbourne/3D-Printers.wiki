@@ -4,7 +4,9 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 
 * Preheating the hot-end is necessary when changing filament or nozzle.
 
-    If you try to extrude or retract filament while the nozzle is not at the melting temperature of the filament, the estruder drive gear is likely to strip the filament, making it more difficult to achieve your task. In any case, what you're trying to do won't work until the nozzle has reached temp.
+    If you try to extrude or retract filament while the nozzle is not at the melting temperature of the filament, the extruder drive gear is likely to strip the filament, making it more difficult to achieve your task. In any case, what you're trying to do won't work until the nozzle has reached temp.
+
+    If changing the nozzle, there is potential to damage the heatbreak and hot end if not preheated. The hotend should also be preheated when tightening a new nozzle into position. 
 
 * The print bed should be pre-heated before calibrating to account for any warping of the bed that may occur due to thermal expansion.
 * Preheating can save time by allowing you to continue to set up the print and have it already at or near the print temp when you are ready to go.
