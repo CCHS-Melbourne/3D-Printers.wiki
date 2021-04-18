@@ -12,4 +12,4 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 
 Never turn off a printer while the hot end is still hot.
 
-The key issue here is that the cold end fan (the fan cooling the heatsink above the hot end) will turn off. Without it running, the filiment in the tube in the cold end can heat to melting temperature and will clog. Typically, disassembly is required to fix this.
+The key issue here is that the cold end fan (the fan cooling the heatsink above the hot end) will turn off. Without it running, the filiment in the tube in the cold end can heat to melting temperature and will clog the tube. Typically, disassembly is required to fix this.
