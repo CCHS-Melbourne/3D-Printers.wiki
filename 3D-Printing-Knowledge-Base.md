@@ -23,15 +23,17 @@ The key issue here is that the heat sink fan of the hot end will turn off if the
 
 ## Filament
 
-A few different plastics commonly used for 3D printing. Each has its benefits and drawbacks. They each require different extrusion temperatures, bed temperatures and bed adhesion methods.
+Filament typically comes in 2 thicknesses. 2.85mm, and 1.75mm. The consistency of the thickness is important for consistent extrusion.
+
+A few different plastics commonly used for 3D printing. Each has different characteristics with different benefits and drawbacks. They each require different extrusion temperatures, bed temperatures and bed adhesion methods.
 
 ### PLA
 
-Typically, PLA is considered to be easiest to work with. It has a lower melting and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than most other options.
+Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower melting and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than many other options.
 
 ### ABS
 
-ABS is tough. It prints at a higher temp than PLA and requries a hotter bed temp to adhere and prevent peeling up at the corners. Sensitivity to heat conditions can also result in poor layer adhesion. Generally it is advised to print ABS in an enclosure to assist with keeping temperatures stable.
+ABS is tough. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell a bit.
 
 ### Nylon
 
