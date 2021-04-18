@@ -13,3 +13,17 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 Never turn off a 3D printer while the hot end is still hot. 50°C is generally considered cool enough that the fan is no longer required.
 
 The key issue here is that the heat sink fan of the hot end will turn off if the printer is turned off. Without it running, the filament in the tube in the heat sink can heat to melting temperature and will clog the tube. Typically, disassembly of the hot end is required to fix this.
+
+***
+
+## Plastics
+
+There are a few different plastics which are commonly used for 3D printing. Each have their benefits and drawbacks. They each requrire different extrusion temperatures, bed temperatures and bed adhesion methods.
+
+Typically, PLA is considered to be easiest to work with. It has a lower melting and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than most other options.
+
+ABS is tough. It prints at a higher temp than PLA and requries a hotter bed temp to adhere and prevent peeling up at the corners. Sensitivity to heat conditions can also result in poor layer adhesion. Generally it is advised to print ABS in an enclosure to assist with keeping temperatures stable.
+
+Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannont print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. It can be reconditioned by heating it for several hours in a dehydrator.
+
+PETG is another tough plastic, but suffers from moisture absorption much like nylon, though is less difficult to print.
