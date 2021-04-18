@@ -10,6 +10,6 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 
 ## Cooldown
 
-Never turn off a printer while the hot end is still hot.
+Never turn off a 3D printer while the hot end is still hot. 50°C is generally considered cool enough.
 
-The key issue here is that the cold end fan (the fan cooling the heatsink above the hot end) will turn off. Without it running, the filiment in the tube in the cold end can heat to melting temperature and will clog the tube. Typically, disassembly is required to fix this.
+The key issue here is that the heat sink fan of the hot end will turn off. Without it running, the filament in the tube in the heat sink can heat to melting temperature and will clog the tube. Typically, disassembly of the hot end is required to fix this.
