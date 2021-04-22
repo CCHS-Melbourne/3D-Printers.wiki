@@ -6,7 +6,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 
 The internet recommended temps for reconditioning filament:
 
-| *Type* | *Temp* | 
+| **Type** | **Temp** | 
 | -- | -- | 
 | PLA |  50°C | 
 | ABS | 65°C | 
