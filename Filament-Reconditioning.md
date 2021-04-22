@@ -34,6 +34,7 @@ The internet recommended temps for reconditioning filament:
 * Weigh the spool again -> Write it down
 
 * Place the spool in a ZipLock bag with a bag of desiccant and the recorded information
+    * Remove excess air from the bag
 
 ### Example Data recording:
 
