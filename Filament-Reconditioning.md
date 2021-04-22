@@ -31,6 +31,10 @@ The internet recommended temps for reconditioning filament:
 
 * Place the spool in a ZipLock bag with a bag of desiccant and the recorded information
 
+### Example Data recording:
 
+| Date | Weight | Temp | Duration | Weight |
+| -- | -- | -- | -- | -- |
+| 2021-04-22 | 752g | 68° | 4.5Hrs | 741g |
 
 
