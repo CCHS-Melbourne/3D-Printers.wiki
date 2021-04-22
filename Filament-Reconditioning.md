@@ -23,12 +23,14 @@ The internet recommended temps for reconditioning filament:
 
 * Select the appropriate temp - write it down
 
-* Let the spool dehydrate for the entire session
+* Let the spool dehydrate for the entire session (5 hours??)
 
 * Remove the spool from the dehydrator
 
 * Weigh the spool again - write it down
 
 * Place the spool in a ZipLock bag with a bag of desiccant and the recorded information
+
+
 
 
