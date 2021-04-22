@@ -29,7 +29,7 @@ A few different plastics commonly used for 3D printing. Each has different chara
 
 ### PLA
 
-Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower melting and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than many other options.
+Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than many other options.
 
 ### ABS
 
