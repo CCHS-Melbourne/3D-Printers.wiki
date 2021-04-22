@@ -1,4 +1,8 @@
-## Dehydration temp
+When left out in the open, the filament will absorb moisture from the air. The moisture content of filament will affect the consistency of extrusion. When the filament is heated in the hot end, the moisture will quickly boil. This creates air pockets in the filament. This can usually be heard as hissing and popping as the filament extrudes.
+
+All filaments are hygroscopic to some degree, though some absorb moisture surprisingly quickly. Nylon and PETG are known for quickly absorbing moisture (days to weeks), resulting in poor print quality. ABS and PET do also absorb moisture at a slower rate with the same effects. 
+
+Fortunately, filament can be reconditioned by heating it to remove moisture. The space has a dehydrator we use for this purpose. The max temp of the dehydrator 68°C (not varified). 
 
 The internet recommended temps for reconditioning filament:
 
@@ -8,3 +12,23 @@ The internet recommended temps for reconditioning filament:
 | ABS | 65°C | 
 | PETG | 65°C | 
 | Nylon	| 70°C | 
+
+## Dehydration Process:
+
+* Weigh the spool - write it down
+
+* Place the spool in the dehydrator
+    * It's best to start dehydrating at the start of a session
+    * Don't leave filament dehydrating while no-one is present
+
+* Select the appropriate temp - write it down
+
+* Let the spool dehydrate for the entire session
+
+* Remove the spool from the dehydrator
+
+* Weigh the spool again - write it down
+
+* Place the spool in a ZipLock bag with a bag of desiccant and the recorded information
+
+
