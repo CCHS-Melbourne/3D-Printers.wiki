@@ -8,7 +8,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 
 ***
 
-## Dehydration Process:
+# Dehydration Process:
 
 The internet recommended temps for reconditioning filament:
 
