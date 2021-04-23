@@ -1,6 +1,6 @@
 # Overview
 
-3D printing at CCHS has been organised with the aim of prioritising ease of use and reliability. We have a number of printers set up with documented processes which are known to work well with each machine. By sticking to the lit path you have the best chance of achieving successful prints without damaging the machines. Stray from the path and fiery doom awaits.
+The overall goal of 3D printing at CCHS is to provide ease of use and reliability. It is notoriously difficult to keep printers in a shared environment functioning consistently. To tackle that we're attempting to set up printers with known good formulas, and to then document best practices for each printer. Hopefully, by sticking to the lit path you'll achieve successful prints without damaging the machines. Stray from the path and fiery doom awaits.
 
 ***
 
