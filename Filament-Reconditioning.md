@@ -14,6 +14,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 | ABS | 65°C | 
 | PETG | 65°C | 
 | Nylon	| 70°C | 
+
 <sub>Source: Internet</sub>
 
 ***
