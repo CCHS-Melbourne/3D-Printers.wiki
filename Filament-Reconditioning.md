@@ -4,7 +4,7 @@ When left out in the open, the filament will absorb moisture from the air. When 
 
 All filaments are hygroscopic to some degree, though some absorb moisture surprisingly quickly. Nylon and PETG are known for quickly absorbing moisture (days to weeks), resulting in poor print quality. ABS and PLA also absorb moisture, but at a slower rate and with the same effects. 
 
-Fortunately, filament can be reconditioned by heating it to remove moisture. The space has a dehydrator we use for this purpose. The max temp of the dehydrator 68°C (not verified). 
+Fortunately, filament can be reconditioned by heating it to remove moisture. The space has a dehydrator we use for this purpose. The max temp of the dehydrator 68°C <sub>(not verified)</sub>. 
 
 ### Recommended temps for reconditioning filament:
 
