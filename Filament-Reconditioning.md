@@ -6,7 +6,7 @@ All filaments are hygroscopic to some degree, though some absorb moisture surpri
 
 Fortunately, filament can be reconditioned by heating it to remove moisture. The space has a dehydrator we use for this purpose. The max temp of the dehydrator 68°C (not verified). 
 
-The internet recommended temps for reconditioning filament:
+### Recommended temps for reconditioning filament:
 
 | **Type** | **Temp** | 
 | -- | -- | 
@@ -14,6 +14,7 @@ The internet recommended temps for reconditioning filament:
 | ABS | 65°C | 
 | PETG | 65°C | 
 | Nylon	| 70°C | 
+<sub>Source: Internet</sub>
 
 ***
 
