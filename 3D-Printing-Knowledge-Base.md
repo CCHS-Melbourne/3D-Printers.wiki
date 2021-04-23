@@ -13,7 +13,7 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 
 * Don't leave a hot end at extrusion temps for extended periods if no filament is loaded.
 
-    * Depending on the hotend design, this can cause the PTFE tubing within the hotend to shrink and require replacement.
+    - Depending on the hotend design, this can cause the PTFE tubing within the hotend to shrink and require replacement.
 
 ***
 
