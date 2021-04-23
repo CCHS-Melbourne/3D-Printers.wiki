@@ -15,7 +15,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 | PETG | 65°C | 
 | Nylon	| 70°C | 
 
-<sub>Source: Internet</sub>
+<sub>Source: [Internet](https://www.printdry.com/how-to-dry-filaments/)</sub>
 
 ***
 
