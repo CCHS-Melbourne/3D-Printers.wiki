@@ -27,7 +27,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
     * It's best to start dehydrating at the start of a session
     * Don't leave filament dehydrating while no-one is present
 
-* Select the appropriate temp -> Write it down
+* Turn it on and select the appropriate temp -> Write it down
 
 * Let the spool dehydrate for the entire session (5 hours??)
 
