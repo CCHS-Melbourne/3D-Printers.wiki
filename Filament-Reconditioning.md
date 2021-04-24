@@ -1,6 +1,6 @@
 # Overview
 
-When left out in the open, the filament will absorb moisture from the air. When the filament is heated in the hot end, the moisture will quickly boil. This creates air pockets in the filament. This can usually be heard as hissing and popping as the filament extrudes. The moisture content of filament will affect the consistency of extrusion and therefore the quality of print; layer adhesion, bed adhesion, surface appearance. 
+When left out in the open, the filament will absorb moisture from the air. When moisture laden filament is heated in the hot end, the moisture will quickly boil. This creates air pockets in the filament. This can usually be heard as hissing and popping as the filament extrudes. The moisture content of filament will affect the consistency of extrusion and therefore the quality of print; layer adhesion, bed adhesion, surface appearance. 
 
 All filaments are hygroscopic to some degree, though some absorb moisture surprisingly quickly. Nylon and PETG are known for quickly absorbing moisture (days to weeks), resulting in poor print quality. ABS and PLA also absorb moisture, but at a slower rate and with the same effects. 
 
