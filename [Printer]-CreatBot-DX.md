@@ -14,4 +14,4 @@ Dual Extruder (one operational)
 
 The printer has some issues, namely: https://github.com/OctoPrint/OctoPrint/issues/1816
 
-Cura definitions: https://community.ultimaker.com/topic/29694-cura-421-definittions-for-creatbot-dx-series-3d-printer/
+[Cura profile](https://community.ultimaker.com/topic/29694-cura-421-definittions-for-creatbot-dx-series-3d-printer/)
