@@ -4,7 +4,7 @@ OctoPrint Address: **duplicator.local** ??
 
 Build Volume: 225 x 145 x 150mm
 
-Filament: PLA 1.75mmØ
+Filament: PLA 1.75mm
 
 Nozzle: 0.4mm
 
