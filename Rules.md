@@ -1,6 +1,6 @@
 Printers are not to be left running overnight / without people present.
 
-Please report issues in the 'Issues' tab. If a nozzle is clogged we need to know about it. Format your issue titles with the printer name first. Issues may include mismatches between documentation and _reality_ - please let us know so we can improve.
+Please report issues in the [Issues tab](https://github.com/CCHS-Melbourne/3DPrinters/issues). If a nozzle is clogged we need to know about it. Format your issue titles with the printer name first. Issues may include mismatches between documentation and _reality_ - please let us know so we can improve.
 
 Filament at the space is free to use, we have _lot_ of it. If you find yourself using an unusually large amount of filament, please consider replacing what you use.
 
