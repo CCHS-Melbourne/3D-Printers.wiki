@@ -1,6 +1,6 @@
 # Don't touch the hot end!
 
-The hot end is hot. Really hot. Don't touch it. 
+The hot end is really hot. Don't touch it. 
 
 ***
 
