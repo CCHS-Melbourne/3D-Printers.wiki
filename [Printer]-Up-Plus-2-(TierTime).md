@@ -14,7 +14,7 @@ Nozzle: 0.4mm
 
 ***
 
-## Software:
+## Software
 
 The only way to communicate with this printer is via the UP Studio software. It is possible to produce G-Code in other slicers for the Up Plus 2, however, UP Studio will still be required to send that file to the printer.
 
@@ -22,7 +22,7 @@ Download: [UP Studio for PC and Mac](https://www.tiertime.com/software/)
 
 ***
 
-## Changing Filament:
+## Changing Filament
 
 1. In Up Studio, open the maintenance tab (Lower-left hand side).
 2. Click on the 'Withdraw' button.
