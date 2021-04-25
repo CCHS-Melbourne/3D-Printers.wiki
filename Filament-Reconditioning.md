@@ -19,7 +19,7 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 
 ***
 
-# Dehydration Process:
+# Dehydration Process
 
 * Weigh the spool -> Write it down
 
