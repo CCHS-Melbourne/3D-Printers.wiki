@@ -1,4 +1,4 @@
-## Preheating
+# Preheating
 
 Before any print, the printer will bring the bed and hot-end to the set temperature for the material being printed. This will take a few minutes. All printers have an option to pre-heat the bed and hot-end. 
 
@@ -15,7 +15,7 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 
 ***
 
-## Cooldown
+# Cooldown
 
 Never turn off a 3D printer while the hot end is still hot. 50°C is generally considered cool enough that the fan is no longer required.
 
@@ -23,7 +23,7 @@ The key issue here is that the heat sink fan of the hot end will turn off if the
 
 ***
 
-## Filament
+# Filament
 
 Filament typically comes in 2 thicknesses. 2.85mm ("3mm"), and 1.75mm. The consistency of the thickness is important for consistent extrusion.
 
