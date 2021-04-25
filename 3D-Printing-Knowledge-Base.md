@@ -51,7 +51,7 @@ ABS is tough. It prints at a higher temp than PLA and requires a hotter bed temp
 
 ### Nylon
 
-Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannont print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned by heating it for several hours in a dehydrator](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning).
+Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannont print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
 
 ### PETG
 
