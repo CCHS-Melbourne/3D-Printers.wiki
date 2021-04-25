@@ -34,8 +34,8 @@ A few different plastics commonly used for 3D printing. Each has different chara
 | -- | -- | -- | -- | -- | -- | -- |
 | PLA | 180°-230° | 20°-60° | Low | Low | Low | Low |
 | ABS | 210°-250° | 80°-110° | High | High | High | High |
-| Nylon | 240°-260° | 70°-100° | High | High | | High |
-| PETG | 210°-250° | 50°-75° | Low | High | | Low |
+| Nylon | 240°-260° | 70°-100° | High | High | Low | High |
+| PETG | 210°-250° | 50°-75° | Low | High | Low | Low |
 
 [A good overview](https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/) of common filament types and their characteristics.
 
