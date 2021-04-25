@@ -11,7 +11,7 @@ Before any print, the printer will bring the bed and hot-end to the set temperat
 * The print bed should be pre-heated before calibrating to account for any warping of the bed that may occur due to thermal expansion.
 * Preheating can save time by allowing you to continue to set up the print and have it already at or near the print temp when you are ready to go.
 
-* **Don't leave a hot end at extrusion temps for extended periods if no filament is loaded.** Depending on the hot end design, this can cause the PTFE tubing within the hot end to shrink, causing blockages which necessitate replacement of the tube.
+* **Don't leave a hot end at extrusion temps for extended periods, especially if no filament is loaded.** Depending on the hot end design, this can cause the PTFE tubing within the hot end to shrink, causing blockages which necessitate replacement of the tube.
 
 ***
 
