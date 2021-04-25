@@ -39,20 +39,20 @@ A few different plastics are commonly used for 3D printing. Each has different c
 
 [A good overview](https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/) of common filament types.
 
-### PLA
+## PLA
 
 Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. PLA also produces minimal (and not unpleasant) smells when heated.
 
 The downside of PLA is that it is less strong than many other options. That is not to say that a well designed PLA part can't be strong, just there are better options if strength is of concern.
 
-### ABS
+## ABS
 
 ABS is tough and durabele. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. ABS is prone to shrinking as it cools. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell bad.
 
-### Nylon
+## Nylon
 
 Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannot print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
 
-### PETG
+## PETG
 
 PETG is s tough plastic which is relatively easy to print, though it suffers from moisture absorption much like nylon.
