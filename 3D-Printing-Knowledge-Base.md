@@ -37,7 +37,7 @@ A few different plastics are commonly used for 3D printing. Each has different c
 | Nylon | 240°-260° | 70°-100° | High | High | Low | High |
 | PETG | 210°-250° | 50°-75° | Low | High | Low | Low |
 
-[A good overview](https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/) of common filament types.
+Here is [a good overview](https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/) of common filament types.
 
 ### PLA
 
