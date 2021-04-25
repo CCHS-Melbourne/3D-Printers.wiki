@@ -27,7 +27,7 @@ The key issue here is that the heat sink fan of the hot end will turn off if the
 
 Filament typically comes in 2 thicknesses. 2.85mm ("3mm"), and 1.75mm. The consistency of the thickness is important for consistent extrusion.
 
-A few different plastics commonly used for 3D printing. Each has different characteristics with different benefits and drawbacks. They each require different extrusion temperatures, bed temperatures and bed adhesion methods.
+A few different plastics are commonly used for 3D printing. Each has different characteristics with different benefits and drawbacks. They each require different extrusion temperatures, bed temperatures and bed adhesion methods.
 
 
 | Type | Extrusion | Bed | Shrinkage | Strength | Smell | Difficulty |
