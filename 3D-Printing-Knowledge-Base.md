@@ -47,12 +47,12 @@ The downside of PLA is that it is less strong than many other options. That is n
 
 ### ABS
 
-ABS is tough. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell a bit.
+ABS is tough and durabele. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. ABS is prone to shrinking as it cools. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell bad.
 
 ### Nylon
 
-Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannont print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
+Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannot print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
 
 ### PETG
 
-PETG is another tough plastic which is relatively easy to print, though it suffers from moisture absorption much like nylon.
+PETG is s tough plastic which is relatively easy to print, though it suffers from moisture absorption much like nylon.
