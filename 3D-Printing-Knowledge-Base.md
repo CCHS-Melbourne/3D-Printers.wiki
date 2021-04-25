@@ -29,9 +29,16 @@ Filament typically comes in 2 thicknesses. 2.85mm ("3mm"), and 1.75mm. The consi
 
 A few different plastics commonly used for 3D printing. Each has different characteristics with different benefits and drawbacks. They each require different extrusion temperatures, bed temperatures and bed adhesion methods.
 
+
+| Type | Extrusion | Bed | Shrinkage | Strength | Smell | Difficulty |
+| -- | -- | -- | -- | -- | -- | -- |
+| PLA | 180°-230° | 20°-60° | Low | Low | Low | 
+
 ### PLA
 
-Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. The downside of PLA is that it is less strong than many other options.
+Typically, PLA (polylactic acid) is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower extrusion and bed temp requirements. lThe lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. PLA also produces minimal (and not unpleasant) smells when heated.
+
+The downside of PLA is that it is less strong than many other options. That is not to say that it's _not_ strong, just there may be better options if strength is of concern.
 
 ### ABS
 
