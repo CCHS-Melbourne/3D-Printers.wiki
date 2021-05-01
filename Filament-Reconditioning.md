@@ -44,4 +44,4 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 | -- | -- | -- | -- | -- |
 | 2021-04-22 | 752g | 68° | 4.5Hrs | 741g |
 
-
+So far it seems that one session is enough to return a spool of ABS to usable condition. Additional sessions have yielded no improvement.
