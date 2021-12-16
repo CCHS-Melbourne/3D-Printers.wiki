@@ -43,7 +43,7 @@ Smaller parts should release easily when the bed cools. Please be patient.
 
 Larger parts may be more difficult to remove. Method for removing TBC
 
-### Take care of the bed.
+### Take care of the bed
 
 Do not use metal tools that can scratch the surface to remove your print.
 
