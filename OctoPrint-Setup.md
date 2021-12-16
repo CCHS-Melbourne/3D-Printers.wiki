@@ -40,7 +40,9 @@ Download Profile:
 
 [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/raw/master/CreatBot%20DX/Cura%20Profile%20-%20CreatBot%20DX.zip)
 
-Creality CR-10 (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
+Ender 3 v2 (Creality) (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
+
+CR-10 (Creality) (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
 
 Duplicator 4 (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourne/3DPrinters/wiki/OctoPrint-Setup#4-add-printer))
 
