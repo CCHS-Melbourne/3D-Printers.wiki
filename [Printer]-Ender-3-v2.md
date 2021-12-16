@@ -23,6 +23,8 @@ TBC
 
 # Filament - PLA Only! 
 
+**PLA extrudes excellently at 200-210°C**
+
 We only use PLA/PLA+ filament on these printers. PLA should be the easiest filament to print with. The PTFE lined throat in the hotend will degrade and result in clogs if the hotend is heated above 230°C. Therefore we don't print with filaments require higher temps. PETG will bond too well with the bed and will damage it when removing prints. ABS requires hotter temps and is somewhat temperature sensitive which causes problems. Nylon requires temps higher than the printer can manage. TPU doesn't play well with bowden tube setups. 
 
 We also avoid filaments which include particular matter like carbon fiber, wood, coffee, due to the tendency for it to bore out the nozzles over time.
