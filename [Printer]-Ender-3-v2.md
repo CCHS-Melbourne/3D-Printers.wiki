@@ -17,4 +17,20 @@ It is the intent that there always be one operational machine with the second re
 
 If something goes wrong and you can't quickly fix it, just swap them out, log the fault with as much detail as you can, and allow people familiar with the machine to get it up and running again. We're past the time where 3D printers are a hobby unto themselves, they are now useful tools which we don't want to be the barrier between you and getting your project done.
 
+# Fault Logging
 
+TBC
+
+# Filament - PLA Only! 
+
+We only use PLA/PLA+ filament on these printers. PLA should be the easiest filament to print with. The PTFE lined throat in the hotend will degrade and result in clogs if the hotend is heated above 230°C. Therefore we don't print with filaments require higher temps. PETG will bond too well with the bed and will damage it when removing prints. ABS requires hotter temps and is somewhat temperature sensitive which causes problems. Nylon requires temps higher than the printer can manage. TPU doesn't play well with bowden tube setups. 
+
+We also avoid filaments which include particular matter like carbon fiber, wood, coffee, due to the tendency for it to bore out the nozzles over time.
+
+If you want to get experimental with filaments, maybe it's time to get your own printer.
+
+# Bed adhesion
+
+The Ender 3 v2 uses a carborundum glass build platform. Filament sticks to this surface very well if the first layer height is ~0.2mm and the filament is extruding correctly.
+
+Take care of the bed. Do not use metal tools that can scratch the surface to remove your print. 
