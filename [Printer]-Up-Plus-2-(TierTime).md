@@ -1,3 +1,6 @@
+This printer was taken into he care of Adric, December 2021.
+
+
 [Manual](https://up3d-dev.github.io/downloads/docs/UP%20Plus%202%20users%204.6.5.pdf)
 
 
@@ -12,9 +15,6 @@ Filament: ABS 1.75mm
 
 Nozzle: 0.4mm
 
-
-
-This printer was taken into he care of Adric, December 2021
 
 ***
 
