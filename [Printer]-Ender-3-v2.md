@@ -39,7 +39,7 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm and the filament is extruding correctly.
 
-Smaller parts should release fairly easily when the bed cools. Please be patient.
+Smaller parts should release easily when the bed cools. Please be patient.
 
 Larger parts may be more difficult to remove. Method for removing TBC
 
