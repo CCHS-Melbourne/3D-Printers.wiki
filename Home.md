@@ -26,7 +26,7 @@ You are encouraged to make liberal use of the [Issues tab](https://github.com/CC
 
 # Printers
 
-[Ender 3 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-Ender-3-v2)
+[Ender 3 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-Ender-3-v2-(Creality))
 
 [Taz 5 (Lulzbot)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Taz-5-(LulzBot))
 
@@ -35,5 +35,3 @@ You are encouraged to make liberal use of the [Issues tab](https://github.com/CC
 [Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
 
 [CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
-
-[Up Plus 2 (TierTime)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Up-Plus-2-(TierTime))
