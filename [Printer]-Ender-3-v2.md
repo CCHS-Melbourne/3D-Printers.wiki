@@ -6,11 +6,11 @@ OctoPrint Address: **???.local**
 
 Build Volume: 220 x 220 x 250 mm
 
-Bed: Carborundum glass
-
 Filament: PLA 1.75mm
 
 Nozzle: 0.4mm
+
+Bed: Carborundum glass
 
 
 At the space we have 2 Ender 3 v2 machines.
