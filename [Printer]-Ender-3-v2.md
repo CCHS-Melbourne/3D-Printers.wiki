@@ -35,6 +35,12 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 # Bed adhesion
 
+**When printing with PLA, set the bed to 50-60°C**
+
 The Ender 3 v2 uses a carborundum glass build platform. Filament sticks to this surface very well if the first layer height is ~0.2mm and the filament is extruding correctly.
 
-Take care of the bed. Do not use metal tools that can scratch the surface to remove your print. 
+### Take care of the bed.
+
+Do not use metal tools that can scratch the surface to remove your print.
+
+Do not 
