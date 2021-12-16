@@ -29,7 +29,7 @@ TBC
 
 We only use PLA/PLA+ filament on these printers. PLA should be the easiest filament to print with. The PTFE lined throat in the hotend will degrade and result in clogs if the hotend is heated above 230°C. Therefore we don't print with filaments require higher temps. PETG will bond too well with the bed and will damage it when removing prints. ABS requires hotter temps and is somewhat temperature sensitive which causes problems. Nylon requires temps higher than the printer can manage. TPU doesn't play well with bowden tube setups. 
 
-We also avoid filaments which include particular matter like carbon fiber, wood, coffee, due to the tendency for it to bore out the nozzles over time.
+We also avoid filaments which include particular matter like carbon fibre, wood, coffee, due to the tendency for it to bore out the nozzles over time.
 
 If you want to get experimental with filaments, maybe it's time to get your own printer.
 
@@ -37,10 +37,12 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 **50-60°C**
 
-The Ender 3 v2 uses a carborundum glass build platform. Filament sticks to this surface very well if the first layer height is ~0.2mm and the filament is extruding correctly.
+The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm and the filament is extruding correctly.
 
 ### Take care of the bed.
 
 Do not use metal tools that can scratch the surface to remove your print.
 
-Do not 
+Do not put additives on the bed. If your first layer is not adhering well, the bed surface is not the reason.
+
+Clean the bed using method TBC
