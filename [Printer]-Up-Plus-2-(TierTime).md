@@ -12,6 +12,10 @@ Filament: ABS 1.75mm
 
 Nozzle: 0.4mm
 
+
+
+This printer was taken into he care of Adric, December 2021
+
 ***
 
 ## Software
