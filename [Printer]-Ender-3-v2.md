@@ -1,6 +1,6 @@
 # Overview
 
-[Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
+[Manual](https://manuals.plus/wp-content/uploads/2020/12/Creality-Ender-3d-Printer-User-Manual.pdf)
 
 OctoPrint Address: **???.local**
 
