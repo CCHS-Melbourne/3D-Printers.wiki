@@ -1,7 +1,20 @@
 # Overview
 
+[Manual](https://usermanual.wiki/Document/BondtechCrealityCR10InstallationGuideV10.1860824749/view)
+
+OctoPrint Address: **???.local**
+
+Build Volume: 220 x 220 x 250 mm
+
+Filament: PLA 1.75mm
+
+Nozzle: 0.4mm
+
+
 At the space we have 2 Ender 3 v2 machines.
 
 It is the intent that there always be one operational machine with the second ready to go should there be a problem with the first. We call this the "warm spare" arrangement.
 
-If something goes wrong and you can't quickly fix it, just swap them out. Log the fault, and allow people familiar with the machine to get it up and running again. 
+If something goes wrong and you can't quickly fix it, just swap them out, log the fault with as much detail as you can, and allow people familiar with the machine to get it up and running again.
+
+
