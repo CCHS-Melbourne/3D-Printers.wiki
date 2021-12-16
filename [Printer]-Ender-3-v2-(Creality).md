@@ -27,7 +27,7 @@ To facilitate this, it is necessary that both printers always be configured iden
 
 TBC
 
-# Filament - PLA Only! 
+# Filament - PLA Only
 
 **PLA - 200-210°C**
 
