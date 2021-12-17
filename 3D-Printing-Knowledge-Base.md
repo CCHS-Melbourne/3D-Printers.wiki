@@ -55,4 +55,4 @@ Nylon is very tough and durable, but requries very high temperatures to print. M
 
 ### PETG
 
-PETG is s tough plastic which is relatively easy to print, though it suffers from moisture absorption much like nylon.
+PETG is a tough plastic that is relatively easy to print with, though it suffers from moisture absorption much like nylon. PETG can bond strongly to glass beds to the point that removing prints can easily result in removing chunks of glass.
