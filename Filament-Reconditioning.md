@@ -44,4 +44,4 @@ Fortunately, filament can be reconditioned by heating it to remove moisture. The
 | -- | -- | -- | -- | -- |
 | 2021-04-22 | 752g | 68° | 4.5Hrs | 741g |
 
-So far it seems that 5hrs is enough to return a spool of ABS to usable condition. Additional sessions have yielded no improvement.
+So far our records have shown that 5hrs is enough to remove as much moisture from ABS or PLA as is possible with this method. Additional sessions have yielded no improvement.
