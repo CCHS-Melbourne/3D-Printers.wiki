@@ -43,7 +43,7 @@ Here is [a good overview](https://all3dp.com/1/3d-printer-filament-types-3d-prin
 
 Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options (but only under very specific conditions). It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. PLA also produces minimal (and not unpleasant) smells when heated.
 
-The downside of PLA is that it is less strong than many other options. That is not to say that a well designed PLA part can't be strong, just there are better options if strength is of concern.
+In the past, PLA has been considered to be less strong than other options, though that is not necessarily a complete view. A well designed PLA part can be strong, but the obvious comparison with ABS has been shown to be not as significant as the reputation suggests. Nylon is a stronger option should it be a critical issue, though printing with nylon requires a more specialised setup.
 
 ### ABS
 
