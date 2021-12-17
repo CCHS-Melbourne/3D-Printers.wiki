@@ -26,7 +26,7 @@ You are encouraged to make liberal use of the [Issues tab](https://github.com/CC
 
 # Printers
 
-[Ender 3 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-Ender-3-v2-(Creality))
+[Ender 3 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-Ender-3-v2-(Creality)) x2
 
 [Taz 5 (Lulzbot)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Taz-5-(LulzBot))
 
