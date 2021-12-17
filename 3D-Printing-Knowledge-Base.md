@@ -41,7 +41,7 @@ Here is [a good overview](https://all3dp.com/1/3d-printer-filament-types-3d-prin
 
 ### PLA
 
-Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options. It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. PLA also produces minimal (and not unpleasant) smells when heated.
+Typically, PLA is considered to be the easiest filament to work with. It is derived from corn starch and is more biodegradable than other options (but only under very specific conditions). It has lower extrusion and bed temp requirements. The lower temperatures also reduce warping of the plastic as it cools, allowing for better bed adhesion. PLA also produces minimal (and not unpleasant) smells when heated.
 
 The downside of PLA is that it is less strong than many other options. That is not to say that a well designed PLA part can't be strong, just there are better options if strength is of concern.
 
