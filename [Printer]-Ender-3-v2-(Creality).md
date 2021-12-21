@@ -63,6 +63,6 @@ While other surfaces can work without heating the bed, this surface does require
 
 Do not use metal tools that can scratch the surface to remove your print.
 
-Do not put additives on the bed (glue, hairspray, etc.) If your first layer is not adhering well, it's more likely because there is already too much *whatever* on the bed.
+Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, and the machine is well set up.
 
 Clean the bed using warm water. If you use soap, make sure to rinse thoroughly. Preheat to 70° before printing.
