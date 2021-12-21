@@ -57,11 +57,11 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm, the bed is clean of all residues and is heated to 50-60°C. 
 
+While other surfaces can work without heating the bed, this surface does require that the bed be heated.
+
 Smaller parts should release easily when the bed cools. Please be patient. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment.
 
 Larger parts may be more difficult to remove. Method for removing TBC.
-
-While other surfaces can work without heating the bed, this surface does require that the bed be heated.
 
 ### Take care of the bed
 
