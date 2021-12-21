@@ -15,6 +15,16 @@ Bed: Carborundum glass
 
 At the space we have 2 Ender 3 v2 machines.
 
+# Known good settings
+
+Filament: PLA
+
+Initial layer thickness: 0.2mm
+
+Bed temp: 50-60°
+
+Extrusion temp: 200°
+
 # Warm spare arrangement
 
 It is the intent that there always be one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
