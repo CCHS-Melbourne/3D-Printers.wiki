@@ -57,6 +57,8 @@ Smaller parts should release easily when the bed cools. Please be patient. Attem
 
 Larger parts may be more difficult to remove. Method for removing TBC.
 
+While other surfaces can work without heating the bed, this surface does require that the bed be heated.
+
 ### Take care of the bed
 
 Do not use metal tools that can scratch the surface to remove your print.
