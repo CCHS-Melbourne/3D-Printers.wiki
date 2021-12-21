@@ -27,7 +27,7 @@ Extrusion temp: 200°
 
 # Cura profiles
 
-The default Cura Ender 3 settings work well. The *Draft* setting with 0.28mm layer heights produces prints in a reasonable time.
+The default Cura Ender 3 settings work well. The **Draft** setting with 0.28mm layer heights produces prints in a reasonable time.
 
 # Warm spare arrangement
 
