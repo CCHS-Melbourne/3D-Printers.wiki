@@ -51,7 +51,7 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 **50-60°C**
 
-The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm.
+The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm, the bed is clean of all residues and is heated to 50-60°C. 
 
 Smaller parts should release easily when the bed cools. Please be patient. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment.
 
