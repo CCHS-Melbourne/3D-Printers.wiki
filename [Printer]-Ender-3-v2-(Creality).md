@@ -53,4 +53,4 @@ Do not use metal tools that can scratch the surface to remove your print.
 
 Do not put additives on the bed (glue, hairspray, etc.) If your first layer is not adhering well, the bed surface is not the reason.
 
-Clean the bed using method TBC
+Clean the bed using warm water. If you use soap, make sure to rinse it thoroughly. Preheat to 70°. 
