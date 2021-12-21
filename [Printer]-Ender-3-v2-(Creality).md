@@ -25,6 +25,10 @@ Bed temp: 50-60°
 
 Extrusion temp: 200°
 
+# Cura profiles
+
+The default Cura Ender 3 settings work well. The *Draft* setting with 0.28mm layer heights produces prints in a reasonable time.
+
 # Warm spare arrangement
 
 It is the intent that there always be one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
