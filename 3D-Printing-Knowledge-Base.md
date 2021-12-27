@@ -62,10 +62,24 @@ PETG is a tough plastic that is relatively easy to print with, though it suffers
 
 ### Remove existing filament
 
-Heat the nozzle to extrusion temp (use the preheat setting in the printer's interface or in octoprint.)
+    Heat the nozzle to extrusion temp (use the preheat setting in the printer's interface or in o OctoPrint.)
 
-Squeeze the clamp to release the spring tension that applies force between the roller and the extruder gear.
+    Squeeze the clamp to release the spring tension that applies force between the roller and the extruder gear.
 
-Pull the loaded filament out of the extruder.
+    Pull the loaded filament out of the extruder.
+
+### Load filament
+
+    Cut the end of the filament at a 45° angle to make insertion easier.
+
+    Squeeze the clamp to unblock the path for the filament to ender the Bowden tube.
+
+    Feed the filament through the extruder and into the Bowden tube, continue to feed the filament into the tube until it you encounter resistance.
+
+    With the hotend at extrusion temp, continue to feed the filament manually while continuing to squeeze the clamp, or release the clamp and advance the extruder in the **Move** interface of the printer.
+
+
+    
+
 
 
