@@ -76,7 +76,7 @@ Clean the bed using warm water. If you use soap, make sure to rinse thoroughly. 
 
 Make sure the power board is turned on at the wall.
 
-The **On switch** for the Ender 3 v2 is located at the rear left of the machine next to the power cable.
+Turn on the printer using the power switch located at the rear left of the machine next to the power cable.
 
 # Off procedure
 
