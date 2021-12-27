@@ -74,6 +74,19 @@ Clean the bed using warm water. If you use soap, make sure to rinse thoroughly. 
 
 # On procedure
 
-First make sure the power board is turned on at the wall.
+Make sure the power board is turned on at the wall.
 
 The **On switch** for the Ender 3 v2 is located at the rear left of the machine next to the power cable.
+
+# Off procedure
+
+Note: Never turn off the machine if the extruder temperature is greater than 50°C with filament loaded. Without the fan running heat will rise into the heatsink potentially melting the filament further up the tube. This can result in filament jams the next time the printer is used.
+
+Turn off the machine using the power switch at the rear left, next to the power cable.
+
+Place the dust cover over the print bed.
+
+Clean up the area around the printer.
+
+
+
