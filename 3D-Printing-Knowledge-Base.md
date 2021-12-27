@@ -78,6 +78,8 @@ PETG is a tough plastic that is relatively easy to print with, though it suffers
 
 * With the hotend at extrusion temp, continue to feed the filament manually while continuing to squeeze the clamp, or release the clamp and advance the extruder in the **Move** interface of the printer.
 
+* Continue to feed the filament until the previous filament has been purged from the nozzle.
+
 
     
 
