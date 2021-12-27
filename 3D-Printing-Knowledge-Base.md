@@ -47,12 +47,25 @@ In the past, PLA has been considered to be less strong than other options, thoug
 
 ### ABS
 
-ABS is tough and durabele. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. ABS is prone to shrinking as it cools. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell bad.
+ABS is tough and durable. It prints at a higher temp than PLA and requires a hotter bed temp to adhere and prevent peeling up at the corners. ABS is prone to shrinking as it cools. Sensitivity to heat conditions can also result in poor layer adhesion. Generally, it is advised to print ABS in an enclosure to assist with keeping temperatures stable. ABS also tends to smell bad.
 
 ### Nylon
 
-Nylon is very tough and durable, but requries very high temperatures to print. Many printers cannot print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with dessicants, preferably in a vacuum sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
+Nylon is very tough and durable but requires very high temperatures to print. Many printers cannot print it depending on the hotend design. Nylon absorbs moisture from the atmosphere readily, after which it becomes difficult to print with. Nylon filament needs to be kept in a dry environment with desiccants, preferably in a vacuum-sealed bag. Like most filaments, nylon [can be reconditioned](https://github.com/CCHS-Melbourne/3DPrinters/wiki/Filament-Reconditioning) by heating it for several hours in a dehydrator.
 
 ### PETG
 
 PETG is a tough plastic that is relatively easy to print with, though it suffers from moisture absorption much like nylon. PETG can bond strongly to glass beds to the point that removing prints can easily result in removing chunks of glass.
+
+
+# Changing filament
+
+### Remove existing filament
+
+Heat the nozzle to extrusion temp (use the preheat setting in the printer's interface or in octoprint.)
+
+Squeeze the clamp to release the spring tension that applies force between the roller and the extruder gear.
+
+Pull the loaded filament out of the extruder.
+
+
