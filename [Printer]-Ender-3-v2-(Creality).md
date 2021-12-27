@@ -70,3 +70,10 @@ Do not use metal tools that can scratch the surface to remove your print.
 Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, and the machine is well set up.
 
 Clean the bed using warm water. If you use soap, make sure to rinse thoroughly. Preheat to 70° before printing.
+
+
+# On procedure
+
+First make sure the power board is turned on at the wall.
+
+The **On switch** for the Ender 3 v2 is located at the rear left of the machine next to the power cable.
