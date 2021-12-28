@@ -69,7 +69,7 @@ Do not use metal tools that can scratch the surface to remove your print.
 
 Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, and the machine is well set up.
 
-# Cleaning the bed
+### Cleaning the bed
 
 Fingerprint oils are a key suspect when filament fails to adhere to the bed. Clean the bed using hot water. If you use soap, make sure to rinse thoroughly. Do not use abrasives on the bed.
 
