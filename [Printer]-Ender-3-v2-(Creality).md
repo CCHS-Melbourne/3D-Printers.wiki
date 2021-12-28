@@ -71,7 +71,7 @@ Do not put additives on the bed (glue, hairspray, etc.) The surface treatment wo
 
 ### Cleaning the bed
 
-Fingerprint oils are a key suspect when filament fails to adhere to the bed. Clean the bed using hot water. If you use soap, make sure to rinse thoroughly. Do not use abrasives on the bed.
+Fingerprint oils are a common reason why filament fails to adhere to the bed. Clean the bed using hot water. If you use soap, make sure to rinse thoroughly. Do not use abrasives on the bed.
 
 # On procedure
 
