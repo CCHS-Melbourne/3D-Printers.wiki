@@ -80,7 +80,7 @@ Turn on the printer using the power switch located at the rear left of the machi
 
 # Off procedure
 
-Note: Never turn off the machine if the extruder temperature is greater than 50°C with filament loaded. Without the fan running heat will rise into the heatsink potentially melting the filament further up the tube. This can result in filament jams the next time the printer is used.
+Note: Never turn off a 3D printer if the nozzle temperature is greater than 50°C with filament loaded. Without the fan running heat will rise into the heatsink potentially melting the filament further up the tube. This can result in filament jams the next time the printer is used.
 
 Turn off the machine using the power switch at the rear left, next to the power cable.
 
