@@ -1,6 +1,8 @@
 
 # Print quality issue: Horizontal banding
 
+2021-12-29
+
 ### Squared and shimmed z-axis stepper mount:
 
 The z-axis stepper and lead screw did not align. The z-axis stepper mounting block was not square on the bottom due to injection molding draft angle. The block was squared using the belt sander, then shimmed 1.5mm to locate the motor shaft more directly under the leadscrew.   
