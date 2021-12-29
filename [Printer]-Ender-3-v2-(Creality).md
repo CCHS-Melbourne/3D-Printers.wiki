@@ -59,7 +59,7 @@ The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this
 
 While other surfaces can achieve good adhesion with PLA without heating the bed, this surface does require that the bed be heated. Parts will detach otherwise.
 
-Smaller parts should release easily when the bed cools. Please be patient. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment.
+Smaller parts should release easily when the bed cools to near 30°C. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment, please be patient, don't force it.
 
 Larger parts may be more difficult to remove. Method for removing TBC.
 
