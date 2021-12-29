@@ -61,7 +61,7 @@ While other surfaces can achieve good adhesion with PLA without heating the bed,
 
 Smaller parts should release easily when the bed cools to near 30°C. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment, please be patient, don't force it.
 
-Larger parts may be more difficult to remove. Method for removing TBC. Try putting it in the fridge after it has cooled and is still not releasing.
+Larger parts may be more difficult to remove. Method for removing TBC. Try putting it in the fridge if your part won't release after the bed has cooled.
 
 ### Take care of the bed
 
