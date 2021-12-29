@@ -80,7 +80,7 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 # On procedure
 
-Make sure the power board is turned on at the wall.
+Make sure the power board is turned on at the wall (beneath the TV on the right).
 
 Turn on the printer using the power switch located at the rear left of the machine next to the power cable.
 
