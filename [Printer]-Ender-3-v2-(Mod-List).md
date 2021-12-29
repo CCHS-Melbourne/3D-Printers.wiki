@@ -9,6 +9,6 @@ The z-axis stepper and lead screw did not align. The z-axis stepper mounting blo
 
 ### Ball-bearing in the Z-axis coupler hack:
 
-To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler and a ball bearing was placed between the motor shaft and the leadscrew to directly transmit the load from the leadscrew (and weight of the gantry) into the stepper motor shaft. https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s
+To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler and a ball bearing was placed between the motor shaft and the leadscrew to directly transmit the load from the leadscrew (and weight of the gantry) into the stepper motor shaft. [YouTube: Alex Kenis - ball bearing trick?](https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s)
 
 Results: https://twitter.com/HackMelbourne/status/1475814344076054533
