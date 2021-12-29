@@ -33,7 +33,7 @@ The default Cura Ender 3 Pro settings work well. The **Draft** setting with 0.28
 
 It is the intent that there always be one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
 
-If something goes wrong and you can't or don't know how to quickly fix it, just swap them out, log the fault with as much detail as you can, and allow people familiar with the machine to get it up and running again. We're past the time where 3D printers are a hobby unto themselves, they are now useful tools which we don't want to be the barrier between you and getting your project done.
+If something goes wrong and you can't or don't know how to quickly fix it, just use the other one, but first log the fault with as much detail as you can. People familiar with the machine can then get it up and running again. We're past the time where 3D printers are a hobby unto themselves, they are now useful tools which we don't want to be the barrier between you and getting your project done.
 
 To facilitate this, it is necessary that both printers always be configured identically. This means that all changes need to be considered carefully and implemented on both machines at the same time
 
@@ -45,7 +45,7 @@ TBC
 
 **PLA - 200-210°C**
 
-We only use PLA/PLA+ filament on these printers. PLA is typically the easiest filament to print with. The PTFE lined throat in the hotend will degrade and result in clogs if the hotend is heated above 230°C, therefore we don't print with filaments that require higher temps. PETG will bond too well with the bed and will damage it when removing prints. ABS requires hotter temps and is somewhat temperature sensitive which causes problems. Nylon requires temps higher than the printer can manage. TPU doesn't play well with bowden tube setups. 
+We only use PLA/PLA+ filament on these printers. PLA is typically the easiest filament to print with. The PTFE lined throat in the hotend will degrade and result in clogs if the hotend is heated above 230°C, therefore we don't print with filaments that require higher temps. PETG will bond too well with the bed and will damage it when removing prints. ABS requires hotter temps and is somewhat temperature sensitive which causes problems. Nylon requires temps higher than the printer can manage. TPU doesn't play well with Bowden tube setups. 
 
 We also avoid filaments that include particular matter like carbon fibre, wood, coffee, due to the tendency for it to bore out the nozzles over time.
 
