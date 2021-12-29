@@ -17,7 +17,7 @@ At the space we have 2 Ender 3 v2 machines.
 
 # Known good settings
 
-Filament: PLA/PLA+
+Filament: PLA/PLA+ 1.75mm
 
 Initial layer thickness: 0.2mm
 
