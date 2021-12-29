@@ -19,4 +19,6 @@ Results: https://twitter.com/HackMelbourne/status/1475814344076054533
 
 Clip holds an extension of the Bowden tube in-line with the extruder filament path. This prevents the filament from coming into the extruder at a sharp angle, therefore resulting in a smoother path with less resistance for the filament.
 
+[Link to Mesh and Fusion 360 model](https://github.com/CCHS-Melbourne/3D-Printers/tree/master/Ender%203%20v2)
+
 ![Bowden tube holder](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Mod%20-%20Bowden%20Holder.jpg)
