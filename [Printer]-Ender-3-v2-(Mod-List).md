@@ -12,3 +12,9 @@ The z-axis stepper and lead screw did not align. The z-axis stepper mounting blo
 To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler and a ball bearing was placed between the motor shaft and the leadscrew to directly transmit the load from the leadscrew (and weight of the gantry) into the stepper motor shaft. [YouTube: Alex Kenis - ball bearing trick?](https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s)
 
 Results: https://twitter.com/HackMelbourne/status/1475814344076054533
+
+# Bowden tube holder
+
+Clip holds an extension of the Bowden tube in-line with the extruder filament path. This prevents the filament from coming into the extruder at a sharp angle, therefore resulting in a smoother path with less resistance or the filament.
+
+![Bowden tube holder](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Mod%20-%20Bowden%20Holder.jpg)
