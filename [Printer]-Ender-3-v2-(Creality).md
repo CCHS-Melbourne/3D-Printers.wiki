@@ -55,9 +55,9 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 **50-60°C**
 
-The Ender 3 v2 uses a carborundum glass build platform. Filament adheres to this surface very well if the first layer height is ~0.2mm, the bed is clean of all residues and is heated to 50-60°C. 
+The Ender 3 v2 uses a carborundum glass print bed. Filament adheres to this surface very well if the first layer height is ~0.2mm, the bed is clean of residues and is heated to 50-60°C. 
 
-While other surfaces can achieve good adhesion with PLA without heating the bed, this surface does require that the bed be heated. Parts will detach otherwise.
+While other surfaces can achieve good adhesion with PLA without heating the bed, this surface does require that the bed be heated. Parts will detach during the print otherwise.
 
 Smaller parts should release easily when the bed cools to near 30°C. Attempting to remove prints before the bed has sufficiently cooled can remove the surface treatment, please be patient, don't force it.
 
