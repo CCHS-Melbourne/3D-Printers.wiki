@@ -21,7 +21,7 @@ Filament: PLA/PLA+ 1.75mm
 
 Initial layer thickness: 0.2mm
 
-Bed temp: 50-60°
+Bed temp: 60°
 
 Extrusion temp: 200°
 
@@ -53,9 +53,9 @@ If you want to get experimental with filaments, maybe it's time to get your own 
 
 # Print bed
 
-**50-60°C**
+**60°C**
 
-The Ender 3 v2 has a glass print bed with a carborundum coating. Filament adheres to this surface very well if the first layer height is ~0.2mm, the bed is clean of residues and is heated to 50-60°C. 
+The Ender 3 v2 has a glass print bed with a carborundum coating. Filament adheres to this surface very well if the first layer height is ~0.2-0.3mm, the bed is clean of residues and is heated to 60°C. 
 
 While other surfaces can achieve good adhesion with PLA without heating the bed, this surface does require that the bed be heated. Parts will detach during the print otherwise.
 
@@ -73,7 +73,7 @@ Try to avoid touching the bed with your hands. Fingerprint oil is the natural en
 
 ### Cleaning the bed
 
-Fingerprint oils are a common reason why filament fails to adhere to the bed. Clean the bed using hot water. If you use soap, make sure to rinse thoroughly. Windex and a lint-free cloth has been recommended though not tried as yet.
+Fingerprint oils are a common reason why filament fails to adhere to the bed. Clean the bed using boiling water (obviously don't pour boiling water on it if it is very cold). You can use dishwashing detergent, however, if you do be sure to rinse the bed off by pouring boiling water over it. Any residue left on the bed will cause bed adhesion issues.
 
 [YouTube: The 3D Printing Zone - Carborundum beds](https://www.youtube.com/watch?v=R4nNMVH6X1o)
 
