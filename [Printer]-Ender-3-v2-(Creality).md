@@ -19,7 +19,7 @@ At the space we have 2 Ender 3 v2 machines.
 
 Filament: PLA/PLA+ 1.75mm
 
-Initial layer thickness: 0.2mm
+Initial layer thickness: 0.2-0.3mm
 
 Bed temp: 60°
 
