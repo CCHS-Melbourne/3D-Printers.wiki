@@ -78,6 +78,29 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 [YouTube: The 3D Printing Zone - Carborundum beds](https://www.youtube.com/watch?v=R4nNMVH6X1o)
 
 
+# Levelling the bed
+
+Lower the bed using the adjustment knobs to the lowest point they will go.
+
+Autohome the machine.
+
+Disable the steppers.
+
+Move the head so that it is over the back left corner of the bed.
+
+If the nozzle is more than a couple of millimetres from the bed, adjust the position of the z-axis limit switch until it is only ~2mm or less from the bed. (This should be already set correctly with the machines at the space).
+
+Start with the back left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
+
+Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper, raise the bed until you feel friction between the nozzle and the paper on all corners.
+
+Now repeat the process on all corners, the aim of this round is to get a consistent friction level on all corners.
+
+Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a fraction of a turn.
+
+
+
+
 # On procedure
 
 Make sure the power board is turned on at the wall (beneath the TV on the right).
