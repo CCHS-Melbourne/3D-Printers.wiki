@@ -94,7 +94,7 @@ Start with the back left corner and bring the height of the bed up to near to th
 
 Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper, raise the bed until you feel friction between the nozzle and the paper on all corners.
 
-Now repeat the process on all corners, the aim of this round is to get a consistent friction level on all corners.
+Repeat the process on all corners, the aim of this round is to get a consistent friction level on all corners.
 
 Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a fraction of a turn.
 
