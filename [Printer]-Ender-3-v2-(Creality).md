@@ -92,11 +92,11 @@ If the nozzle is more than a couple of millimetres from the bed, adjust the posi
 
 Start with the back left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
 
-Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper, raise the bed until you feel friction between the nozzle and the paper on all corners.
+Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper raise the bed until you feel friction between the nozzle and the paper on all corners.
 
-Repeat the process on all corners, the aim of this round is to get a consistent friction level on all corners.
+Repeat the process with the paper on all corners, the aim of this round is to get a consistent friction level on all corners.
 
-Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a fraction of a turn.
+Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a minor fraction of a turn.
 
 
 
