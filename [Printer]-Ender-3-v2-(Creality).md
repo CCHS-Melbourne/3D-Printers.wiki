@@ -80,6 +80,8 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 # Levelling the bed
 
+![Rotation Direction](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Ender%203%20v2%20-%20Bed%20Level%20Up-Down.png)
+
 Lower the bed using the adjustment knobs to the lowest point they will go (springs fully compressed)
 
 Autohome the machine.
