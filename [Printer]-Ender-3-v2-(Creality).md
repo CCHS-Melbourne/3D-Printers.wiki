@@ -39,7 +39,7 @@ To facilitate this, it is necessary that both printers always be configured iden
 
 # Fault Logging
 
-TBC
+Please file an issue on https://github.com/CCHS-Melbourne/3D-Printers/issues
 
 # Filament - PLA Only
 
