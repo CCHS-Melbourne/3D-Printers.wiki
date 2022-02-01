@@ -3,6 +3,8 @@
 
 2021-12-29
 
+# Z-axis alignment
+ 
 ### Squared and shimmed z-axis stepper mount:
 
 The z-axis stepper and lead screw did not align. The z-axis stepper mounting block was not square on the bottom due to injection molding draft angle. This resulted in the stepper mounting at an angle when screws were tight, and misaligned to the leadscrew. The block was squared using the belt sander, then shimmed 1.5mm to locate the motor shaft more directly under the leadscrew.   
