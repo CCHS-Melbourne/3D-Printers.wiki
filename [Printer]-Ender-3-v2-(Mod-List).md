@@ -2,8 +2,6 @@
 # Print quality issue: Horizontal banding
 
 2021-12-29
-
-# Z-axis alignment
  
 ### Squared and shimmed z-axis stepper mount:
 
