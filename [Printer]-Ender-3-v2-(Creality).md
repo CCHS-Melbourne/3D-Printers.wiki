@@ -100,7 +100,11 @@ Repeat the process with the paper on all corners, the aim of this round is to ge
 
 Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a minor fraction of a turn.
 
+# Firmware
 
+The firmware can be easily overwritten by having a .bin file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards.
+
+[Official Ender 3 v2 firmware](https://forums.creality3dofficial.com/download/ender-series/ender-3-v2/)
 
 
 # On procedure
