@@ -105,7 +105,9 @@ Print a Bed Test and measure the thickness of the resultant first layer. A full 
 The firmware can be easily overwritten by having a .bin file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards.
 
 [Currently installed firmware:](https://forums.creality3dofficial.com/download/ender-series/ender-3-v2/)
+
 Ender-3 V2_4.2.2
+
 Marlin-2.0.1 - V1.0.2 (Factory Firmware)
 
 
