@@ -88,11 +88,11 @@ Autohome the machine.
 
 Disable the steppers.
 
-Move the head so that it is over the back left corner of the bed.
+Move the head so that it is over the back-left corner of the bed.
 
 If the nozzle is more than a couple of millimetres from the bed, adjust the position of the z-axis limit switch until it is only ~2mm or less from the bed. (This should be already set correctly with the machines at the space).
 
-Start with the back left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
+Start with the back-left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
 
 Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper raise the bed until you feel friction between the nozzle and the paper on all corners.
 
