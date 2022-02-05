@@ -106,9 +106,8 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 [Currently installed firmware:](https://forums.creality3dofficial.com/download/ender-series/ender-3-v2/)
 
-Ender-3 V2_4.2.2
-
-Marlin-2.0.1 - V1.0.2 (Factory Firmware)
+`Ender-3 V2_4.2.2`
+`Marlin-2.0.1 - V1.0.2 (Factory Firmware)`
 
 
 # On procedure
