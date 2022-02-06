@@ -63,7 +63,7 @@ PETG is a tough plastic that is relatively easy to print with, though it suffers
 
 ### Remove existing filament
 
-* Heat the nozzle to extrusion temp (use the preheat setting in the printer's interface or in o OctoPrint.)
+* Heat the nozzle to extrusion temp (use the preheat setting in the printer's interface or in OctoPrint.)
 
 * Squeeze the clamp to release the spring tension that applies force between the roller and the extruder gear.
 
