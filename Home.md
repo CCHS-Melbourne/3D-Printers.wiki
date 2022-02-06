@@ -6,7 +6,7 @@ The hot end is really hot. Don't touch it.
 
 # Overview
 
-The overall goal of 3D printing at CCHS is to provide ease of use and reliability. It is notoriously difficult to keep printers in a shared environment functioning consistently. To tackle that we're attempting to set up printers with known good formulas, and to then document best practices for each printer. Hopefully, by sticking to the lit path you'll achieve successful prints without damaging the machines. Stray from the path and fiery doom awaits. Unfortunately, to date, we've had minimal success, though through documentation and patience we hope to improve.
+The overall goal of 3D printing at CCHS is to provide ease of use and reliability. It is notoriously difficult to keep printers in a shared environment functioning consistently. To tackle that we're attempting to set up printers with known good formulas, and to then document best practices for each printer. Hopefully, by sticking to the lit path you'll achieve successful prints without damaging the machines. Stray from the path and fiery doom awaits.
 
 ***
 
