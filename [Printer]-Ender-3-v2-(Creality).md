@@ -108,7 +108,7 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 # Micro SD card slot
 
-**The cards go in upside down**. That's the printed side down.
+**The cards go in upside down**. That's the printed side down. Hold tight while we sort out the Octoprint servers so you don't need to deal with that.
 
 
 # On procedure
