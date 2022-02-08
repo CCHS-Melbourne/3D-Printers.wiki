@@ -108,7 +108,7 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 # Micro SD card slot
 
-**The cards go in upside down**. As noted in the #Firmware section, if there is a .bin file in the root of the SD card, the bootloader will reflash the printer with the contents of that .bin file when it is turned on. 
+**The cards go in upside down**. That's the printed side down.
 
 
 # On procedure
