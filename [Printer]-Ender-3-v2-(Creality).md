@@ -31,9 +31,9 @@ The default Cura Ender 3 Pro settings work well. The **Draft** setting with 0.28
 
 # Warm spare arrangement
 
-It is the intent that there always be one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
+It is the intent that there always be at least one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
 
-If something goes wrong and you can't or don't know how to quickly fix it, just use the other one, but first log the fault with as much detail as you can. People familiar with the machine can then get it up and running again. We're past the time where 3D printers are a hobby unto themselves, they are now useful tools which we don't want to be the barrier between you and getting your project done.
+If something goes wrong and you can't or don't know how to quickly fix it, just use the other one, but first log the fault with as much detail as you can. People familiar with the machine can then get it up and running again. We're past the time when 3D printers are a hobby unto themselves, they are now useful tools which we don't want to be the barrier between you and getting your project done.
 
 To facilitate this, it is necessary that both printers always be configured identically. This means that all changes need to be considered carefully and implemented on both machines at the same time
 
@@ -105,6 +105,10 @@ Print a Bed Test and measure the thickness of the resultant first layer. A full 
 The firmware can be easily overwritten by having a .bin file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards.
 
 [Currently installed firmware:](https://forums.creality3dofficial.com/download/ender-series/ender-3-v2/) `Ender-3 V2_4.2.2 - Marlin-2.0.1 - V1.0.2 (Factory Firmware)`
+
+# Micro SD card slot
+
+**The cards go in upside down**. As noted in the #Firmware section, if there is a .bin file in the root of the SD card, the bootloader will reflash the printer with the contents of that .bin file when it is turned on. 
 
 
 # On procedure
