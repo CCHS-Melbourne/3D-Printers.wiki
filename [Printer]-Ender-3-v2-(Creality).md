@@ -63,6 +63,8 @@ Smaller parts should release easily when the bed cools beyond 30°C. Attempting 
 
 Larger parts may be more difficult to remove, though waiting for the bed to drop below 40° usually results in parts coming off more easily. Be patient. Do not use a metal scraper.
 
+We have found that printing with a brim typically works well at limiting corners from curling and preventing small parts from detaching.
+
 ### Take care of the bed
 
 Do not use metal tools that can scratch the surface to remove your print.
