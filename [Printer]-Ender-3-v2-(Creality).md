@@ -4,7 +4,7 @@
 
 OctoPrint Address: **???.local**
 
-Build Volume: 220 x 220 x 250 mm
+Build Volume: L220 x W220 x H250 mm
 
 Filament: PLA 1.75mm
 
@@ -110,7 +110,7 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 # Micro SD card slot
 
-**The cards go in upside down**. That's the printed side down. Hold tight while we sort out the Octoprint servers so you don't need to deal with that.
+**The cards go in upside down**. That's the printed side facing down and the contacts facing up. Hold tight while we sort out the Octoprint servers so you don't need to deal with that.
 
 
 # On procedure
