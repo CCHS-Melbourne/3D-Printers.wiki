@@ -2,7 +2,7 @@
 
 [Manual](https://manuals.plus/wp-content/uploads/2020/12/Creality-Ender-3d-Printer-User-Manual.pdf)
 
-OctoPrint Address: cosmo.local, wanda.local
+OctoPrint Addresses: cosmo.local, wanda.local
 
 Build Volume: L220 x W220 x H250 mm
 
