@@ -13,7 +13,7 @@ Nozzle: 0.4mm
 Bed: Glass with carborundum coating
 
 
-At the space we have 2 Ender 3 v2 machines.
+At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda.
 
 # Known good settings
 
