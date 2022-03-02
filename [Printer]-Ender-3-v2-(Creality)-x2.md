@@ -84,13 +84,15 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 ![Rotation Direction](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Ender%203%20v2%20-%20Bed%20Level%20Up-Down.png)
 
+Note: If the print bed is already near to being level but needs recalibrating, then you only need to lower the bed by one full turn of the adjustment knobs in step one. 
+
 1. Lower the bed using the adjustment knobs to the lowest point they will go (springs fully compressed)
 
-2. Autohome the machine.
+2. Autohome the machine. `Prepare > Auto Home`
 
-3. Disable the steppers.
+3. Disable the steppers. `Prepare > Disable Steppers`
 
-4. Move the head so that it is over the back-left corner of the bed (this should be the highest part)
+4. Manually move the head and bed so that the nozzle is over the back-left corner of the bed (this should be the highest part)
 
 5. If the nozzle is more than a couple of millimetres from the bed, adjust the position of the z-axis limit switch until it is only ~2mm or less from the bed. (This should be already set correctly with the machines at the space).
 
@@ -98,9 +100,9 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 7. Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper, raise the bed until you feel friction between the nozzle and the paper on all corners.
 
-Repeat the process with the paper on all corners, the aim of this round is to get a consistent slightly higher friction level on all corners.
+8. Repeat the process with the paper on all corners, the aim of this round is to get a consistent slightly higher friction level on all corners.
 
-Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than ~5° at a time.
+9. Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than ~5° at a time.
 
 # Firmware
 
