@@ -120,7 +120,7 @@ Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/
 
 # On procedure
 
-Make sure the power board is turned on at the wall (beneath the TV on the right).
+Make sure the power board is turned on at the wall. The power point is beneath the TV to the right of the printers, and the power board is the left socket.
 
 Turn on the printer using the power switch located at the rear left of the machine next to the power cable.
 
@@ -130,7 +130,7 @@ Note: Never turn off a 3D printer if the nozzle temperature is greater than 50°
 
 Turn off the machine using the power switch at the rear left, next to the power cable.
 
-Place the dust cover over the print bed.
+Place the dust cover over the print bed displaying the correct state of the printer.
 
 Clean up the area around the printer.
 
