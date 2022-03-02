@@ -84,23 +84,23 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 ![Rotation Direction](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Ender%203%20v2%20-%20Bed%20Level%20Up-Down.png)
 
-Lower the bed using the adjustment knobs to the lowest point they will go (springs fully compressed)
+1. Lower the bed using the adjustment knobs to the lowest point they will go (springs fully compressed)
 
-Autohome the machine.
+2. Autohome the machine.
 
-Disable the steppers.
+3. Disable the steppers.
 
-Move the head so that it is over the back-left corner of the bed.
+4. Move the head so that it is over the back-left corner of the bed (this should be the highest part)
 
-If the nozzle is more than a couple of millimetres from the bed, adjust the position of the z-axis limit switch until it is only ~2mm or less from the bed. (This should be already set correctly with the machines at the space).
+5. If the nozzle is more than a couple of millimetres from the bed, adjust the position of the z-axis limit switch until it is only ~2mm or less from the bed. (This should be already set correctly with the machines at the space).
 
-Start with the back-left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
+6. Start with the back-left corner and bring the height of the bed up to near to the nozzle just by eye (less than 1mm). Bring all of the corners up at the same time. If you bring them up one at a time you'll create a situation where the springs will lose tension on one corner. The aim is to keep the tension across the corners consistent.
 
-Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper raise the bed until you feel friction between the nozzle and the paper on all corners.
+7. Again, starting with the rear left, slide a piece of paper between the nozzle and the bed. While wiggling the paper, raise the bed until you feel friction between the nozzle and the paper on all corners.
 
-Repeat the process with the paper on all corners, the aim of this round is to get a consistent friction level on all corners.
+Repeat the process with the paper on all corners, the aim of this round is to get a consistent slightly higher friction level on all corners.
 
-Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than a minor fraction of a turn.
+Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than ~5° at a time.
 
 # Firmware
 
@@ -110,8 +110,13 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 # Micro SD card slot
 
-**The cards go in upside down**. That's the printed side facing down and the contacts facing up. Hold tight while we sort out the Octoprint servers so you don't need to deal with that.
+**The cards go in upside down**. That's the printed side facing down and the contacts facing up. The list of files on the card may not properly populate when you insert the card. Eject the card by pushing it, then re-insert it. 
 
+
+# Octoprint servers
+
+The printers are connected to Octoprint servers with addresses cosmo.local (left), and wanda.local (right).
+Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/OctoPrint-Setup) guide to connect Cura on your laptop to the printers.
 
 # On procedure
 
