@@ -1,19 +1,18 @@
 # Overview
 
+At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda. Both are set up identically.
+
 [Manual](https://manuals.plus/wp-content/uploads/2020/12/Creality-Ender-3d-Printer-User-Manual.pdf)
 
-OctoPrint Addresses: cosmo.local, wanda.local
+OctoPrint Addresses: **cosmo.local, wanda.local**
 
-Build Volume: L220 x W220 x H250 mm
+Build Volume: **L220 x W220 x H250 mm**
 
-Filament: PLA 1.75mm
+Filament: **PLA 1.75mm**
 
-Nozzle: 0.4mm
+Nozzle: **0.4mm**
 
-Bed: Glass with carborundum coating
-
-
-At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda.
+Bed: **Glass with carborundum coating "Ultrabase"**
 
 # Known good settings
 
@@ -69,7 +68,9 @@ We have found that printing with a brim typically works well at limiting corners
 
 Do not use metal tools that can scratch the surface to remove your print.
 
-Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, the bed is level, and the first layer depth is set to 0.2mm.
+Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, the bed is level, and the first layer depth is set to 0.2mm. Note: The bed on Wanda adheres slightly less well than the bed on Cosmo. Try increasing bed temp to 65° when printing on Wanda.
+
+Typically we've found that printing with a Brim works well with this bed type. The Brim assists with bed adhesion but also gives you a way to identify bed-level issues before your print really gets underway. 
 
 Try to avoid touching the bed with your hands. Fingerprint oil is the natural enemy of bed adhesion.
 
