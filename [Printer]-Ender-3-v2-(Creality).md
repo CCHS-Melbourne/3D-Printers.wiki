@@ -16,13 +16,13 @@ Bed: **Glass with carborundum coating "Ultrabase"**
 
 # Known good settings
 
-Filament: PLA/PLA+ 1.75mm
+Filament: **PLA/PLA+ 1.75mm**
 
-Initial layer thickness: 0.2-0.3mm
+Initial layer thickness: **0.2-0.3mm**
 
-Bed temp: 60°
+Bed temp: **60°**
 
-Extrusion temp: 200°
+Extrusion temp: **200°**
 
 # Cura profiles
 
