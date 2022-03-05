@@ -22,3 +22,11 @@ Clip holds an extension of the Bowden tube in-line with the extruder filament pa
 [Link to Mesh and Fusion 360 model](https://github.com/CCHS-Melbourne/3D-Printers/tree/master/Ender%203%20v2)
 
 ![Bowden tube holder](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Mod%20-%20Bowden%20Holder.jpg)
+
+
+# Octoprint Server Mount
+
+Brackets to mount the Octoprint server, and camera.
+
+(2D and 3D files)[https://github.com/CCHS-Melbourne/3D-Printers/tree/master/Ender%203%20v2/Octoprint%20Mount]
+
