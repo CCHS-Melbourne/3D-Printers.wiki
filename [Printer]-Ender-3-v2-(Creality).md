@@ -64,8 +64,6 @@ Larger parts may be more difficult to remove, though waiting for the bed to drop
 
 We have found that printing with a Brim typically works well at limiting corners from curling and preventing small parts from detaching. The Brim assists with bed adhesion but also gives you a way to identify bed-level issues before your print gets underway.
 
-Note: The bed on Wanda adheres slightly less well than the bed on Cosmo. Try increasing bed temp to 65° when printing on Wanda.
-
 ### Take care of the bed
 
 Do not use metal tools that can scratch the surface to remove your print.
