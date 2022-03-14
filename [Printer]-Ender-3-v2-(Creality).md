@@ -114,7 +114,7 @@ Note: If the print bed is already near to being level but needs recalibrating, t
 
 # Firmware
 
-The firmware can be easily overwritten by having a `.bin` file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards, ideally the SD card will only contain g-code files.
+The firmware can be easily overwritten by having a `.bin` file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards. Ideally, any SD card inserted into the machines will only contain g-code files.
 
 [Currently installed firmware:](https://forums.creality3dofficial.com/download/ender-series/ender-3-v2/) `Ender-3 V2_4.2.2 - Marlin-2.0.1 - V1.0.2 (Factory Firmware)`
 
