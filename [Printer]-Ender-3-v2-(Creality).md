@@ -72,14 +72,14 @@ Do not put additives on the bed (glue, hairspray, etc.) The surface treatment wo
 
 Try to avoid touching the bed with your hands. Fingerprint oil is the natural enemy of bed adhesion.
 
-## Cleaning the bed
+### Cleaning the bed
 
 Fingerprint oils are a common reason why filament fails to adhere to the bed. Clean the bed by pouring boiling water over it. No soap or any other additive is necessary, no scrubbing required. Obviously, don't pour boiling water on the bed if it is very cold.
 
 [YouTube: The 3D Printing Zone - Carborundum beds](https://www.youtube.com/watch?v=R4nNMVH6X1o)
 
 
-# Levelling the bed
+## Levelling the bed
 
 ![Rotation Direction](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Ender%203%20v2%20-%20Bed%20Level%20Up-Down.png)
 
