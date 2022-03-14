@@ -36,5 +36,5 @@ Brackets to mount the Octoprint server, and camera.
 
 When the printer is powered off, the printer will draw power from the Raspberry Pi data connection to power the motherboard and screen. Custom data cables without the +5V wire were made to eliminate this issue.
 
-![Custom data cable](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/OctoPrint%2005%20-%20Custom%20Data%20Cable.jpg?raw=true]
+![Custom data cable](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/OctoPrint%2005%20-%20Custom%20Data%20Cable.jpg?raw=true)
 
