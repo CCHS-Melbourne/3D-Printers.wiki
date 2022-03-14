@@ -24,7 +24,9 @@ Clip holds an extension of the Bowden tube in-line with the extruder filament pa
 ![Bowden tube holder](https://raw.githubusercontent.com/CCHS-Melbourne/3D-Printers/master/Wiki%20Images/Mod%20-%20Bowden%20Holder.jpg)
 
 
-# Octoprint server mount
+# Octoprint server
+
+## Mount
 
 2022-03-05
 
@@ -32,7 +34,7 @@ Brackets to mount the Octoprint server, and camera.
 
 [2D and 3D files](https://github.com/CCHS-Melbourne/3D-Printers/tree/master/Ender%203%20v2/Octoprint%20Mount)
 
-# Octoprint data cable
+## Data cable
 
 2022-03-15
 
