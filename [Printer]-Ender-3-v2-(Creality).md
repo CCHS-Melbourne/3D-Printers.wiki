@@ -116,7 +116,7 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 
 # Octoprint servers
 
-The printers are connected to Octoprint servers with addresses cosmo.local (left), and wanda.local (right).
+The printers are connected to Octoprint servers with addresses `cosmo.local` (left), and `wanda.local` (right).
 Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/OctoPrint-Setup) guide to connect Cura on your laptop to the printers.
 
 # On procedure
