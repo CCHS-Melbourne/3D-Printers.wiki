@@ -133,7 +133,7 @@ Turn off the machine using the power switch at the rear left, next to the power 
 
 Place the dust cover over the print bed displaying the correct state of the printer.
 
-Clean up the area around the printer.
+Clean up the area around the printer, place scraps in the bin and discarded parts in the discarded part container. 
 
 
 
