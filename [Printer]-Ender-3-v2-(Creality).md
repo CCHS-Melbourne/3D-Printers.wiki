@@ -110,6 +110,8 @@ Note: If the print bed is already near to being level but needs recalibrating, t
 
 9. Print a Bed Test and measure the thickness of the resultant first layer. A full rotation of the adjustment knobs is 0.5mm, so at this stage you shouldn't need to adjust more than ~5° at a time.
 
+10. If you print with a Brim, the Brim may reveal bed level issues at the start of a print allowing you to make fine adjustments if necessary.
+
 # Firmware
 
 The firmware can be easily overwritten by having a `.bin` file in the root directory of an inserted SD card when the printer is turned on. Be careful when inserting random SD cards, ideally the SD card will only contain g-code files.
