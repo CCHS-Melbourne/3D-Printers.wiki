@@ -68,7 +68,7 @@ We have found that printing with a Brim typically works well at limiting corners
 
 Do not use metal tools that can scratch the surface to remove your print.
 
-Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, the bed is level, and the first layer depth is set to 0.2mm.
+Do not put additives on the bed (glue, hairspray, etc.) The surface treatment works well when clean, heated, the bed is level, and the first layer depth is set appropriately.
 
 Try to avoid touching the bed with your hands. Fingerprint oil is the natural enemy of bed adhesion.
 
