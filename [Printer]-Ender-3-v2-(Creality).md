@@ -38,9 +38,9 @@ To facilitate this, it is necessary that both printers always be configured iden
 
 # Octoprint servers
 
-Octoprint servers are web interfaces for 3D printers. They allow the user to send files directly to the printer without the use of an SD card. While it does require some setup to connect, once set up they represent a very convenient way to control and monitor print operations.
+[Octoprint servers](https://octoprint.org/) are web interfaces for 3D printers. They allow the user to send files directly to the printer without the use of an SD card or computer directly connected to the printer. While it does require some setup to connect, once set up they represent a very convenient way to control and monitor print operations.
 
-The Ender 3 v2 printers are connected to [Octoprint servers](https://octoprint.org/) with addresses `cosmo.local` (left), and `wanda.local` (right).
+The Ender 3 v2 printers are connected to Octoprint servers with addresses `cosmo.local` (left), and `wanda.local` (right).
 Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/OctoPrint-Setup) guide to connect Cura on your laptop to the printers. Alternatively, you can log directly into the printers through your web browser to upload files to the printers.
 
 # Fault Logging
