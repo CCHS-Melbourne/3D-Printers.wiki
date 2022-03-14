@@ -36,6 +36,11 @@ If something goes wrong and you can't or don't know how to quickly fix it, just 
 
 To facilitate this, it is necessary that both printers always be configured identically. This means that all changes need to be considered carefully and implemented on both machines at the same time
 
+# Octoprint servers
+
+The printers are connected to Octoprint servers with addresses `cosmo.local` (left), and `wanda.local` (right).
+Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/OctoPrint-Setup) guide to connect Cura on your laptop to the printers.
+
 # Fault Logging
 
 Please file an issue on https://github.com/CCHS-Melbourne/3D-Printers/issues
@@ -112,12 +117,6 @@ The firmware can be easily overwritten by having a .bin file in the root directo
 # Micro SD card slot
 
 **The cards go in upside down**. That's the printed side facing down and the contacts facing up. The list of files on the card may not properly populate when you insert the card. Eject the card by pushing it, then re-insert it. 
-
-
-# Octoprint servers
-
-The printers are connected to Octoprint servers with addresses `cosmo.local` (left), and `wanda.local` (right).
-Follow the [OctoPrint-Setup](https://github.com/CCHS-Melbourne/3D-Printers/wiki/OctoPrint-Setup) guide to connect Cura on your laptop to the printers.
 
 # On procedure
 
