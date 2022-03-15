@@ -34,7 +34,7 @@ Brackets to mount the Octoprint server, and camera.
 
 [2D and 3D files](https://github.com/CCHS-Melbourne/3D-Printers/tree/master/Ender%203%20v2/Octoprint%20Mount)
 
-![Octoprint Mount](https/://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/Octoprint%2007%20-%20Mount.jpg?raw=true)
+![Octoprint Mount](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/Octoprint%2007%20-%20Mount.jpg?raw=true)
 
 ### Data cable
 
