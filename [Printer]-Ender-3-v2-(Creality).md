@@ -120,7 +120,7 @@ The firmware can be easily overwritten by having a `.bin` file in the root direc
 
 # Micro SD card slot
 
-**The cards go in upside down**. That's the printed side facing down and the contacts facing up. The list of files on the card may not properly populate when you insert the card. Eject the card by pushing it, then re-insert it. 
+**The cards go in upside down**. That is, the printed side faces down, and the contacts face up. The list of files on the card may not properly populate when you insert the card. Eject the card by pushing it, then re-insert it. 
 
 # On procedure
 
