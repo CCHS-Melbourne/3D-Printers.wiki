@@ -40,10 +40,20 @@ Brackets to mount the Octoprint server, and camera.
 
 2022-03-15
 
-When the printer is powered off at the power supply it will draw power from the Raspberry Pi data connection to power the motherboard and screen. Custom data cables without the +5V wire were made to eliminate this issue.
+Problem: When the printer is powered off at the power supply it will draw power from the Raspberry Pi data connection to power the motherboard and screen.
+
+Fix: Custom data cables without the +5V wire were made to eliminate this issue.
 
 ![USB micro wiring](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/OctoPrint%2006%20-%20USB%20Micro%20Wiring.jpg?raw=true)
 
 ![Custom data cable](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/OctoPrint%2005%20-%20Custom%20Data%20Cable.jpg?raw=true)
 
+### Buck Converter
 
+2022-03-19
+
+Problem: The Raspberry Pi 3B+ displays an Undervolt detection error. Despite claims, this is not fixed by removing the 5v wire from the OctoPrint data cable. While this error can be disabled, the mod also provides convenience in that the OctoPrint server requires no separate power supply and is turned on and off with the printer.
+
+Fix: A DC-DC LM2596 1.5V - 35V Step Down Adjustable buck converter is used to power the Raspberry Pi from the printer's 24v power supply. The buck converter is set to 5.2v (maximum within the raspberry Pi specification).
+
+![Buck Converter](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/OctoPrint%2008%20-%20Buck%20Converter.jpg?raw=true)
