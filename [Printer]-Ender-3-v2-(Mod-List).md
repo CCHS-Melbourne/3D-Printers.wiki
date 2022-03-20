@@ -11,6 +11,8 @@ The z-axis stepper and lead screw did not align. The z-axis stepper mounting blo
 
 To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler and a ball bearing was placed between the motor shaft and the leadscrew to directly transmit the load from the leadscrew (and weight of the gantry) into the stepper motor shaft. [YouTube: Alex Kenis - ball bearing trick?](https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s)
 
+![No more horizontal banding](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/Print%20Quality%20-%20Horizontal%20Banding%20Fix.jpg?raw=true)
+
 Results: https://twitter.com/HackMelbourne/status/1475814344076054533
 
 # Bowden tube holder
