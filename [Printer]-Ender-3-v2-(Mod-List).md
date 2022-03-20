@@ -52,7 +52,7 @@ Brackets to mount the Octoprint server, and camera.
 
 2022-03-19
 
-**Problem:** The Raspberry Pi 3B+ displays an Undervolt detection error. Despite claims, this is not fixed by removing the 5v wire from the OctoPrint data cable. While this error can be disabled, the mod also provides convenience in that the OctoPrint server requires no separate power supply and is turned on and off with the printer.
+**Problem:** The Raspberry Pi 3B+ displays an Undervolt detection error. Few power supplies appear to prevent the flag from being triggered during startup. Despite claims, this is not fixed by removing the 5v wire from the OctoPrint data cable. While this error can be disabled, the mod also provides convenience in that the OctoPrint server requires no separate power supply and is turned on and off with the printer.
 
 **Fix:** A DC-DC LM2596 1.5V - 35V Step Down Adjustable buck converter is used to power the Raspberry Pi from the printer's 24v power supply. The buck converter is set to 5.2v (maximum within the raspberry Pi specification).
 
