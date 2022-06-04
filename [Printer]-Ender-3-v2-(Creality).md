@@ -4,7 +4,7 @@ At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda. Both are set u
 
 [Manual](https://manuals.plus/wp-content/uploads/2020/12/Creality-Ender-3d-Printer-User-Manual.pdf)
 
-OctoPrint Addresses: `cosmo.local`, `wanda.local`
+OctoPrint Addresses: `cosmo.local (192.168.0.51)`, `wanda.local (192.168.0.31)`
 
 Build Volume: **L220 x W220 x H250 mm**
 
