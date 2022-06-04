@@ -85,6 +85,8 @@ Log into OctoPrint and accept the request
 * Username: cchs
 * Password: hackmelb
 
+If the list of printers doesn't auto-populate you may need to manually add the printer using the **Add** button. The IP Addresses of the printers are available on the wiki page for each printer. 
+
 ![Click Accept](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2001%20-%20Allow%20Request.jpg)
 
 Go back to Cura and click **Connect**
