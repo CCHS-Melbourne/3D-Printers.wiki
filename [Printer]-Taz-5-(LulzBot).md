@@ -4,6 +4,6 @@ OctoPrint Address: **taz.local**
 
 Build Volume: 290 x 275 x 250mm
 
-Filament: ABS 2.85mm
+Filament: ABS 1.75mm
 
 Nozzle: 0.6mm
