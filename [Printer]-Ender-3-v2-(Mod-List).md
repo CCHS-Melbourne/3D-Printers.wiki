@@ -11,7 +11,7 @@
 
 ### Ball-bearing in the Z-axis coupler hack:
 
-To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler and a ball bearing was placed between the motor shaft and the leadscrew to directly transmit the load from the leadscrew (and weight of the gantry) into the stepper motor shaft. [YouTube: Alex Kenis - ball bearing trick?](https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s)
+To account for the remaining misalignment of the z-axis stepper shaft to the lead screw, the rigid coupler was replaced with a spring coupler. A ball bearing was also placed between the motor shaft and the leadscrew. This directly transmits the load from the leadscrew (and weight of the gantry) into the stepper motor shaft while allowing for slight misalignment. [YouTube: Alex Kenis - ball bearing trick?](https://www.youtube.com/watch?v=zI-Fb8uTTKs&t=463s)
 
 ![No more horizontal banding](https://github.com/CCHS-Melbourne/3D-Printers/blob/master/Wiki%20Images/Print%20Quality%20-%20Horizontal%20Banding%20Fix.jpg?raw=true)
 
