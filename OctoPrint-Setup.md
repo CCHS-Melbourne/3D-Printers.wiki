@@ -1,6 +1,6 @@
 ![OctoPrint Logo](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%20-%20Logo.png)
 
-## 1) Download and Install Cura
+## 1) Downloading and Installing Cura
 
 ### For Creality CR-10S5, Duplicator 4, CreatBot DX:
 
@@ -18,7 +18,7 @@ Note: Cura LulzBot Edition comes with the OctoPrint Connection plugin pre-instal
 
 ***
 
-## 2) Install the OctoPrint Connection Plugin
+## 2) Installing the OctoPrint Connection Plugin
 
 **Marketplace** (top-right of Cura window)
 
@@ -32,7 +32,7 @@ Plugins > Community Plugins > OctoPrint Connection
 
 ***
 
-## 3) Add Printer Profile
+## 3) Adding Printer Profile
 
 Download Profile:
 
@@ -48,7 +48,7 @@ Duplicator 4 (Already in Cura, skip to [Step 4](https://github.com/CCHS-Melbourn
 
 Copy contents of the Zip to the Cura Resources folder: C:\Program Files\Ultimaker Cura 4.8.0\resources
 
-## 4) Add Printer
+## 4) Adding Printer
 
 Settings > Printer > Add Printer...
 
@@ -64,7 +64,7 @@ Review settings and click **Next**
 
 ***
 
-## 5) Connect Printer to OctoPrint
+## 5) Connecting Printer to OctoPrint
 
 Settings > Printer > Manage Printers...
 
