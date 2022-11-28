@@ -89,6 +89,8 @@ If the list of printers doesn't auto-populate you may need to manually add the p
 
 `Kerrin added The IP addresses can change from time to time so you might have to dig a bit deeper :-) 22/9/22`
 
+Some of the OctoPrint units draw power from the printers. You won't be able to connect to these OctoPrint instances unless the printer is turned on. Trace the cables to see if the unit is powered from mains or not.
+
 ![Click Accept](https://github.com/CCHS-Melbourne/3DPrinters/blob/master/Wiki%20Images/OctoPrint%2001%20-%20Allow%20Request.jpg)
 
 Go back to Cura and click **Connect**
