@@ -4,7 +4,7 @@ At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda. Both are set u
 
 [Manual](https://manuals.plus/wp-content/uploads/2020/12/Creality-Ender-3d-Printer-User-Manual.pdf)
 
-OctoPrint Addresses: `cosmo.local (192.168.0.8)`, `wanda.local (192.168.0.9)`
+OctoPrint Addresses: `cosmo.local (192.168.0.212)`, `wanda.local (192.168.0.211)`
 
 `Kerrin added Wanda is 192.168.0.50 (22/9/22)`
 
