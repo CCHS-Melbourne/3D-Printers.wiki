@@ -6,8 +6,6 @@ At the space we have 2 Ender 3 v2 machines named Cosmo and Wanda. Both are set u
 
 OctoPrint Addresses: `cosmo.local (192.168.0.212)`, `wanda.local (192.168.0.211)`
 
-`Kerrin added Wanda is 192.168.0.50 (22/9/22)`
-
 Build Volume: **L220 x W220 x H250 mm**
 
 Filament: **PLA 1.75mm**
