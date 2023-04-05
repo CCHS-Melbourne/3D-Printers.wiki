@@ -22,7 +22,7 @@ Initial layer thickness: **0.2-0.3mm**
 
 Bed temp: **60°**
 
-Extrusion temp: **200°**
+Extrusion temp: **210°**
 
 # Cura profiles
 
