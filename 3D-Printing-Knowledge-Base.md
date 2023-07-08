@@ -82,7 +82,18 @@ PETG is a tough plastic that is relatively easy to print with, though it suffers
 * Continue to feed the filament until the previous filament has been purged from the nozzle.
 
 
-    
+# Squish
+
+It's good practice to have the extruder extrude a line slightly wider than the width of the nozzle opening. This is commonly referred to as squish.
+Assuming you have a 0.4mm nozzle, you want your line width to be set slightly thicker. 0.45 is appropriate. This makes sure that extrusion is forced into the bed/layer beneath a bit.
+
+Cura has settings for line width for all line types.
+
+
+# Wall inset and Hole expansion
+
+These 2 settings in Cura can be used to adjust the tolerances of prints. It's a common characteristic of FDM printers to produce holes that are slightly undersized, and outer walls slightly oversized. Typically, a wall inset of 0.1mm on a 0.4mm nozzle is required, and a similar amount for hole expansion will result in more accurate prints.
+
 
 
 
