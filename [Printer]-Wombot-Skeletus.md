@@ -12,7 +12,7 @@ No part-cooling fan
 
 Bed relay? Something to do with issues getting to / holding temp??
 
-## Suggested Upgrades
+## Suggested Upgrades:
 
 Diagnose and repair bed heating issue
 
