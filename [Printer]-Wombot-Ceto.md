@@ -6,11 +6,13 @@ Donated to the space by April Staines on 2024-03-05
 
 400mm x 400mm x 500mm build volume
 
-Fully enclosed
+250mm x 250mm x 380mm build volume
+
+Enclosed
 
 Automatic Bed Levelling
 
-Heated Bed capable of 105 Degrees C
+Heated Bed capable of 105°C
 
 Dual MK10 Print Head
 
