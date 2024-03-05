@@ -1,3 +1,13 @@
 Donated to the space by April Staines on 2024-03-05
 
 Build Volume: 400 x 400 x 500 mm
+Software: Marlin
+
+
+## Known issues:
+
+X-Axis linear rail is rough
+
+No part cooling fan
+
+Bed relay? Something to do with issues getting to / holding temp??
