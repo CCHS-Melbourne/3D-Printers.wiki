@@ -1,5 +1,8 @@
 Donated to the space by April Staines on 2024-03-05
 
+[Wayback Machine Listing on Aurarum - Wombot Skeletus](https://web.archive.org/web/20171129235441/http://www.aurarum.com.au/wombot-3d-printers/598-wombot-skeletus-3d-printer.html)
+
+
 ## Specs:
 
 Build Volume: 400 x 400 x 500 mm
