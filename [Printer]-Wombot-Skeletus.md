@@ -20,7 +20,7 @@ Software: Marlin
 
 ## Known issues:
 
-X-Axis linear motion is not - likely linear bearing issue
+X-Axis linear motion is clunky - likely linear bearing issue
 
 No part-cooling fan
 
