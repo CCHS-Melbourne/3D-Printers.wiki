@@ -4,8 +4,6 @@ Donated to the space by April Staines on 2024-03-05
 
 ## Specs:
 
-400mm x 400mm x 500mm build volume
-
 250mm x 250mm x 380mm build volume
 
 Enclosed
