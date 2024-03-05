@@ -8,6 +8,12 @@ Software: Marlin
 
 X-Axis linear rail is rough
 
-No part cooling fan
+No part-cooling fan
 
 Bed relay? Something to do with issues getting to / holding temp??
+
+## Suggested Upgrades
+
+Add part-cooling fan
+Diagnose and repair bed heating issue
+Replace linear bearing (possibly swap X-Axis with Z-Axis.
