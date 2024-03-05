@@ -9,7 +9,7 @@ Software: Marlin
 
 ## Known issues:
 
-X-Axis linear rail is rough
+X-Axis linear motion is not - likely linear bearing issue
 
 No part-cooling fan
 
