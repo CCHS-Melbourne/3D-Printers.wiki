@@ -28,6 +28,10 @@ Extrusion temp: **210°**
 
 The default Cura Ender 3 Pro settings work well. The **Draft** setting with 0.28mm layer heights produces prints in a reasonable time.
 
+# Print bed
+
+Info about printing with and caring for the Ultrabase print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
+
 # Warm spare arrangement
 
 It is the intent that there always be at least one operational machine with the second ready to go should there be a problem with the first. This is a standard "warm spare" arrangement.
@@ -56,10 +60,6 @@ We only use PLA/PLA+ filament on these printers. PLA is typically the easiest fi
 We also avoid filaments that include particulate matter like carbon fibre, wood, coffee, aluminium, due to the tendency for it to bore out the nozzles relatively quickly.
 
 If you want to get experimental with filaments, maybe it's time to get your own printer.
-
-# Ultrabase Print bed
-
-Info about printing with and caring for the print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
 
 ## Levelling the bed
 
