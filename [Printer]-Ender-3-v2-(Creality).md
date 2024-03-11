@@ -12,7 +12,9 @@ Filament: **PLA 1.75mm**
 
 Nozzle: **0.4mm**
 
-Bed: **Glass with carborundum coating "Ultrabase"**
+### Bed:
+* Ultrabase (Carborundum surface)
+Info about printing on and caring for this print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
 
 # Known good settings
 
