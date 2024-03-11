@@ -57,9 +57,9 @@ We also avoid filaments that include particulate matter like carbon fibre, wood,
 
 If you want to get experimental with filaments, maybe it's time to get your own printer.
 
-# Print bed
+# Ultrabase Print bed
 
-[Ultrabase section in knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
+Info about printing with and caring for the print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
 
 ## Levelling the bed
 
