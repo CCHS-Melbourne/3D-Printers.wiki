@@ -94,7 +94,7 @@ Cura has settings for line width for all line types.
 
 These 2 settings in Cura can be used to adjust the tolerances of prints. It's a common characteristic of FDM printers to produce holes that are slightly undersized, and outer walls slightly oversized. Typically, a wall inset of 0.1mm on a 0.4mm nozzle is required, and a similar amount for hole expansion will result in more accurate prints.
 
-# Print Bed
+# Print Beds
 
 ## Ultrabase
 
