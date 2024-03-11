@@ -7,8 +7,8 @@ Donated 2024-03-08
 * 300 x 300 x 400
 
 ### Bed:
-* Ultrabase (Carborundum surface)
-Info about printing on and caring for the Ultrabase print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
+* Ultrabase (Carborundum surface).
+Info about printing on and caring for this print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
 
 ### Hotend:
 * All metal
