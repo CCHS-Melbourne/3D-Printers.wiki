@@ -124,7 +124,7 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 # Print Bed - Borosilicate Glass
 
-Printing on clean, smooth, borosilicate glass is an excellent option for at least some filaments. From experience, it works very well with PLA and PETG. So if you're having trouble with the Ultra base surface you can always flip the bed over and print on the shiny side.
+Printing on clean, smooth, borosilicate glass is an excellent option for at least some filaments. From experience, it works very well with PLA and PETG. If you're having trouble with the Ultra base surface you can always flip the bed over and print on the shiny side.
 
 Printing on glass works best when the bed is squeaky clean with no residue whatsoever. IPA can still leave a residue which will impact bed adhesion. Take the bed off the printer and polish it by fogging it up with your breath then cleaning it with a cotton rag. Solutions including glue stick and hair spray are not necessary if the bed is squeaky clean.
 
