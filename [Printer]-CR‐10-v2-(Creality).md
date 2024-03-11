@@ -21,6 +21,10 @@ Info about printing on and caring for this print bed is contained in the [knowle
 
 ## BLTouch Sensor
 
+[Bed levelling proceedture](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#bltouch-sensor-bed-levelling)
+
+
+
 The BLTouch sensor is the red glowing probe connected to the head of the CR 10 3D printer. The probe records a matrix of height data across the bed which is used to adjust Z-height on-the-fly while printing to keep the extruder a consistent distance from the bed. Theoretically, manual bed levelling is no longer required. However, if issues consistent with the bed being out-of-level are occurring, then recalibration of the sensor data may be required through the Bed Levelling Procedure.
 
 ### Bed Levelling Procedure
