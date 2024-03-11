@@ -8,6 +8,7 @@ Donated 2024-03-08
 
 ### Bed:
 * Ultrabase (Carborundum surface)
+Info about printing on and caring for the Ultrabase print bed is contained in the [knowledge base](https://github.com/CCHS-Melbourne/3D-Printers/wiki/3D-Printing-Knowledge-Base#ultrabase-print-bed)
 
 ### Hotend:
 * All metal
