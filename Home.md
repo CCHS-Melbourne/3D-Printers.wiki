@@ -24,14 +24,9 @@ You are encouraged to make liberal use of the [Issues tab](https://github.com/CC
 
 ***
 
-# Printers
+# Active Printers
 
 [Ender 3 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-Ender-3-v2-(Creality)) x2
 
-[Taz 5 (Lulzbot)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Taz-5-(LulzBot))
+[CR-10 v2 (Creality)](https://github.com/CCHS-Melbourne/3D-Printers/wiki/%5BPrinter%5D-CR%E2%80%9010-v2)
 
-[CR-10 S5 (Creality)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CR-10S5-(Creality))
-
-[Duplicator 4 (Wanhao)](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-Duplicator-4-(Wanhao))
-
-[CreatBot DX](https://github.com/CCHS-Melbourne/3DPrinters/wiki/%5BPrinter%5D-CreatBot-DX)
