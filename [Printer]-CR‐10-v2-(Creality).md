@@ -1,6 +1,6 @@
 Donated 2024-03-08
 
-### Firmware and Manual
+### Firmware and Manual:
 [Creality Website](https://www.creality.com/pages/download-cr-10s-pro-v2)
 
 ### Build volume:
