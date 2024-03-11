@@ -122,4 +122,16 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 [YouTube: The 3D Printing Zone - Carborundum beds](https://www.youtube.com/watch?v=R4nNMVH6X1o)
 
+# Print Bed - Borosilicate Glass
+
+Printing on clean, smooth, borosilicate glass is an excellent option for at least some filaments. From experience, it works very well with PLA and PETG. So if you're having trouble with the Ultra base surface you can always flip the bed over and print on the shiny side.
+
+Printing on glass works best when the bed is squeaky clean with no residue whatsoever. IPA can still leave a residue which will impact bed adhesion. Take the bed off the printer and polish it by fogging it up with your breath then cleaning it with a cotton rag. Solutions including glue stick and hair spray are not necessary if the bed is squeaky clean.
+
+After printing, parts can be stuck to the bed too well. Patience is a virtue. Waiting for the bed to cool down typically results in the part just popping off with little or no force. This is particularly important when printing PETG with a large surface area. It can adhere so well that removing parts will take chunks of glass with it. Again, be patient and let it cool down.
+
+
+
+
+
 
