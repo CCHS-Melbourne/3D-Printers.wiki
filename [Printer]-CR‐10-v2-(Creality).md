@@ -1,5 +1,8 @@
 Donated 2024-03-08
 
+### Firmware and Manual
+[Creality Website](https://www.creality.com/pages/download-cr-10s-pro-v2)
+
 ### Build volume:
 * 300 x 300 x 400
 
@@ -14,9 +17,6 @@ Donated 2024-03-08
 * Auto bed-levelling
 * Silent stepper drivers
 * Filiment runout sensor
-
-### Firmware Download
-[Creality Website](https://www.creality.com/pages/download-cr-10s-pro-v2)
 
 ## BLTouch Sensor
 
