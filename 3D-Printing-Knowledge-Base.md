@@ -94,7 +94,9 @@ Cura has settings for line width for all line types.
 
 These 2 settings in Cura can be used to adjust the tolerances of prints. It's a common characteristic of FDM printers to produce holes that are slightly undersized, and outer walls slightly oversized. Typically, a wall inset of 0.1mm on a 0.4mm nozzle is required, and a similar amount for hole expansion will result in more accurate prints.
 
-# Ultrabase Print Bed
+# Print Bed
+
+## Ultrabase
 
 PLA: **60°C**
 
@@ -122,7 +124,10 @@ Fingerprint oils are a common reason why filament fails to adhere to the bed. Cl
 
 [YouTube: The 3D Printing Zone - Carborundum beds](https://www.youtube.com/watch?v=R4nNMVH6X1o)
 
-# Print Bed - Borosilicate Glass
+## Borosilicate Glass
+
+* PLA: 60° 
+* PETG: 80°
 
 Printing on clean, smooth, borosilicate glass is an excellent option for at least some filaments. From experience, it works very well with PLA and PETG. If you're having trouble with the Ultra base surface you can always flip the bed over and print on the shiny side.
 
